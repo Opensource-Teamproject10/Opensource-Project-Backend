@@ -116,9 +116,9 @@ public class KakaoApiService {
     private String fetchImageWithFallback(String name) {
 
 
-        String img = fetchImageFromGoogle(name);
-        if (img != null) return img;
-        img = fetchImageFromNaver(name);
+//        String img = fetchImageFromGoogle(name);
+//        if (img != null) return img;
+       String img = fetchImageFromNaver(name);
         if (img != null) return img;
         return "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800";
     }
