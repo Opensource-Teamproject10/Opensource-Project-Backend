@@ -52,6 +52,8 @@ src/main/resources/application-secret.properties
 
 # MySQL 데이터 볼륨 (Docker 컨테이너 내부 데이터)
 mysql/data/
+mysql/logs/
+mysql/tmp/
 
 # ============================
 # 🧰 OS / Editor Junk
