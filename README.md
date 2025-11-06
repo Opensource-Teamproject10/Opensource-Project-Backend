@@ -29,5 +29,5 @@ USE restaurant_db;
 # 3. 테이블 데이터 보기
 SELECT * FROM restaurant;
 ```
-
-test
+수동 pull request
+https://github.com/Opensource-Teamproject10/Opensource-Project-Backend/compare/feature/server...Songjaol:feature/server
