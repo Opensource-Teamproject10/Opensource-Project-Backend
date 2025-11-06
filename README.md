@@ -29,3 +29,5 @@ USE restaurant_db;
 # 3. 테이블 데이터 보기
 SELECT * FROM restaurant;
 ```
+
+test
