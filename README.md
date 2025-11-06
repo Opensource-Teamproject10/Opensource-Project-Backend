@@ -1,3 +1,4 @@
+
 1단계 먼저 제가 올린 코드 모두를 clone해서 모든 파일을 받습니다.
 
 2단계 dockerfile과 같은 위치에 .env 파일을 만듭니다
@@ -28,4 +29,3 @@ USE restaurant_db;
 # 3. 테이블 데이터 보기
 SELECT * FROM restaurant;
 ```
-
