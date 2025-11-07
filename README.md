@@ -33,4 +33,4 @@ SELECT * FROM restaurant;
 TRUNCATE TABLE restaurant;
 ```
 수동 pull request
-https://github.com/Opensource-Teamproject10/Opensource-Project-Backend/compare/feature/server...Songjaol:feature/serve
+https://github.com/Opensource-Teamproject10/Opensource-Project-Backend/compare/feature/server...Songjaol:feature/server
