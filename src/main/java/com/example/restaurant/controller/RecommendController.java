@@ -1,6 +1,5 @@
 package com.example.restaurant.controller;
 
-
 import com.example.restaurant.dto.FoodRecommendationDto;
 import com.example.restaurant.entity.Restaurant;
 import com.example.restaurant.repository.RestaurantRepository;
@@ -9,10 +8,10 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-
 import java.util.ArrayList;
 import java.util.List;
-
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
 @RestController
 @RequestMapping("/api/recommend")
@@ -20,12 +19,13 @@ import java.util.List;
 @CrossOrigin(origins = "*")
 public class RecommendController {
 
-
     private final KakaoApiService kakaoApiService;
     private final RestaurantRepository restaurantRepository;
 
+    // 단일 스레드 풀 — 중복 insert 방지
+    private static final ExecutorService executor = Executors.newSingleThreadExecutor();
 
-    /** 1. 기분 + 음식종류 기반 음식 추천 리스트 반환 */
+    /** ✅ 1. 기분 + 음식종류 기반 음식 추천 리스트 반환 */
     @GetMapping("/foods")
     public ResponseEntity<List<FoodRecommendationDto>> recommendFoods(
             @RequestParam String mood,
@@ -54,23 +54,33 @@ public class RecommendController {
         return ResponseEntity.ok(result);
     }
 
-
-    /** 2. 선택된 음식 기반으로 지역 맛집 검색 */
+    /** ✅ 2. 지역 + 음식 기반 맛집 추천 (비동기 수집 구조 적용) */
     @GetMapping("/restaurants")
     public ResponseEntity<List<Restaurant>> getRestaurantsByFood(
             @RequestParam String region,
             @RequestParam String food) {
 
-
         String keyword = region + " " + food + " 맛집";
+        System.out.println("🍽️ 검색 키워드: " + keyword);
 
+        // 1️⃣ DB에서 먼저 검색
+        List<Restaurant> list = restaurantRepository.findByRegionContainingAndNameContaining(region, food);
 
-// Kakao API 통해 맛집 검색 + 저장
-        kakaoApiService.fetchAndSaveRestaurants(keyword);
+        // 2️⃣ DB가 비어있으면 Kakao API 비동기 수집
+        if (list.isEmpty()) {
+            executor.submit(() -> {
+                try {
+                    kakaoApiService.fetchAndSaveRestaurants(keyword);
+                    System.out.println("🕓 데이터 없음 → 비동기 수집 시작: " + keyword);
+                } catch (Exception ignored) {}
+            });
 
+            // ⚠️ 프론트는 빈 리스트를 받으면 “로딩 중” UI 표시 가능
+            return ResponseEntity.ok(List.of());
+        }
 
-// 저장된 DB에서 해당 지역+음식이 포함된 식당 목록 반환
-        List<Restaurant> result = restaurantRepository.findByRegionContainingAndNameContaining(region, food);
-        return ResponseEntity.ok(result);
+        // 3️⃣ DB에 데이터가 있으면 바로 반환
+        System.out.println("📦 [" + keyword + "] DB 로드: " + list.size() + "개");
+        return ResponseEntity.ok(list);
     }
 }
