@@ -34,3 +34,10 @@ TRUNCATE TABLE restaurant;
 ```
 수동 pull request
 https://github.com/Opensource-Teamproject10/Opensource-Project-Backend/compare/feature/server...Songjaol:feature/server
+
+테스트 url
+1. 지역+음식
+   http://localhost:8081/api/recommend/restaurants?region=%ED%99%8D%EB%8C%80&food=%EC%B9%98%ED%82%A8
+
+2. 음식+기분
+   http://localhost:8081/api/recommend/foods?mood=%ED%96%89%EB%B3%B5&foodType=%ED%95%9C%EC%8B%9D
