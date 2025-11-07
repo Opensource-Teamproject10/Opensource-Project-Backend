@@ -23,7 +23,6 @@ services:
         "--skip-character-set-client-handshake"
       ]
 
-
   server:
     build: .
     container_name: restaurant-server
@@ -32,12 +31,7 @@ services:
       - db
     ports:
       - "8081:8081"
+    env_file:
+      - .env
     environment:
-      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/restaurant_db?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
-      SPRING_DATASOURCE_USERNAME: ${MYSQL_USER}
-      SPRING_DATASOURCE_PASSWORD: ${MYSQL_PASSWORD}
-      SPRING_JPA_HIBERNATE_DDL_AUTO: update
-      API_KAKAO_KEY: ${API_KAKAO_KEY}
-      API_NAVER_CLIENT_ID: ${API_NAVER_CLIENT_ID}
-      API_NAVER_CLIENT_SECRET: ${API_NAVER_CLIENT_SECRET}
-      API_GOOGLE_KEY: ${API_GOOGLE_KEY}
+      SPRING_PROFILES_ACTIVE: docker
