@@ -15,6 +15,6 @@ public interface RestaurantRepository extends JpaRepository<Restaurant, Long> {
     List<Restaurant> findByRegion(String region);
     @Query("SELECT r FROM Restaurant r WHERE REPLACE(r.region, ' ', '') = :normalizedRegion")
     List<Restaurant> findByNormalizedRegion(@Param("normalizedRegion") String normalizedRegion);
-
+    List<Restaurant> findByRegionContainingAndNameContaining(String region, String name);
 
 }

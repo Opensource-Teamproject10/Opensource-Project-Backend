@@ -115,10 +115,9 @@ public class KakaoApiService {
     /** 이미지 검색 (Google → Naver → 기본) */
     private String fetchImageWithFallback(String name) {
 
-
 //        String img = fetchImageFromGoogle(name);
 //        if (img != null) return img;
-       String img = fetchImageFromNaver(name);
+        String img = fetchImageFromNaver(name);
         if (img != null) return img;
         return "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800";
     }
@@ -185,7 +184,7 @@ public class KakaoApiService {
 
 
 
-    private String fetchImageFromNaver(String name) {
+    public String fetchImageFromNaver(String name) {
         try {
             String url = "https://openapi.naver.com/v1/search/image?query=" +
                     URLEncoder.encode(name + " 음식 메뉴", StandardCharsets.UTF_8) +
@@ -209,6 +208,6 @@ public class KakaoApiService {
                 }
             }
         } catch (Exception ignored) {}
-        return null;
+        return "https://images.unsplash.com/photo-1600891964599-f61ba0e24092";
     }
 }
