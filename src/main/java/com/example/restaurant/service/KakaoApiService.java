@@ -38,18 +38,14 @@ public class KakaoApiService {
     private static final String KAKAO_API_URL = "https://dapi.kakao.com/v2/local/search/keyword.json";
 
     /** 지역 이름으로 음식점 수집 및 저장 */
-    public void fetchAndSaveRestaurants(String query) {
+    public void fetchAndSaveRestaurants(String keyword) {
         synchronized (this) {
             try {
-                // “음식점” → “맛집” 자동 변환
-                String search = query.contains("음식점")
-                        ? query.replace("음식점", "맛집")
-                        : query;
 
                 HttpClient client = HttpClient.newHttpClient();
                 ObjectMapper mapper = new ObjectMapper();
 
-                List<Restaurant> fetched = fetchFromKakao(search, client, mapper);
+                List<Restaurant> fetched = fetchFromKakao(keyword, client, mapper);
                 if (fetched.isEmpty()) return;
 
                 // 중복 제거 (name + address 기준)
@@ -65,7 +61,7 @@ public class KakaoApiService {
 
                 if (!newOnes.isEmpty()) {
                     restaurantRepository.saveAll(newOnes);
-                    System.out.println("✅ [" + search + "] 새 데이터 " + newOnes.size() + "개 저장");
+                    System.out.println("✅ [" + keyword + "] 새 데이터 " + newOnes.size() + "개 저장");
                 }
 
             } catch (Exception ignored) {}
