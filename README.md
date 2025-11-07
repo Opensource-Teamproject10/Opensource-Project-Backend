@@ -34,7 +34,7 @@ https://github.com/Opensource-Teamproject10/Opensource-Project-Backend/compare/f
 
 
 환경변수.env 파일
-# ===== Database =====
+===== Database =====
 MYSQL_ROOT_PASSWORD=1234
 MYSQL_USER=team
 MYSQL_PASSWORD=1234
@@ -42,7 +42,7 @@ SPRING_DATASOURCE_URL=jdbc:mysql://db:3306/restaurant_db?serverTimezone=Asia/Seo
 SPRING_DATASOURCE_USERNAME=team
 SPRING_DATASOURCE_PASSWORD=1234
 
-# ===== API Keys =====
+===== API Keys =====
 API_KAKAO_KEY=KakaoAK c3cb0e2c97616f5fa45e104817c461a2
 API_NAVER_CLIENT_ID=5ruGnwiw1PdvCM3fXoYw
 API_NAVER_CLIENT_SECRET=b8mTVdVcfc
