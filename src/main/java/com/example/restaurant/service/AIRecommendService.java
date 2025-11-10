@@ -1,12 +1,16 @@
 package com.example.restaurant.service;
 
 import com.example.restaurant.dto.FoodRecommendationDto;
+import com.example.restaurant.entity.User;
 import com.example.restaurant.entity.UserFoodLog;
 import com.example.restaurant.repository.UserFoodLogRepository;
+import com.example.restaurant.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 
+import java.time.LocalDateTime;
+import java.time.temporal.ChronoUnit;
 import java.util.*;
 import java.util.stream.Collectors;
 
@@ -16,7 +20,7 @@ public class AIRecommendService {
 
     private final UserFoodLogRepository userFoodLogRepository;
     private final KakaoApiService kakaoApiService;
-
+    private final UserRepository userRepository;
     /**
      * ✅ AI 추천 (Map 그룹핑 + 캐시 적용)
      * 같은 userId + mood 조합이면 캐시에서 바로 반환됨.
@@ -24,72 +28,82 @@ public class AIRecommendService {
     @Cacheable(value = "recommendations", key = "#userId + '-' + #mood")
     public List<FoodRecommendationDto> getAIRecommendations(Long userId, String mood) {
 
-        // 1️⃣ DB에서 로그 전부 가져오기
-        List<UserFoodLog> logs = userFoodLogRepository.findAll();
-        if (logs.isEmpty()) return List.of();
+        User targetUser = userRepository.findById(userId)
+                .orElseThrow(() -> new RuntimeException("User not found"));
 
-        // 2️⃣ 유저별 음식 로그를 Map으로 그룹핑 (빠른 접근)
-        Map<Long, Set<String>> userFoodMap = logs.stream()
-                .collect(Collectors.groupingBy(
-                        UserFoodLog::getUserId,
-                        Collectors.mapping(UserFoodLog::getFoodName, Collectors.toSet())
-                ));
+        // 1️⃣ 동일한 기분(mood)으로 필터링된 모든 로그 조회
+        List<UserFoodLog> logs = userFoodLogRepository.findByMood(mood);
 
-        // 3️⃣ 타깃 유저 음식 목록
-        Set<String> targetFoods = userFoodMap.getOrDefault(userId, Set.of());
-        if (targetFoods.isEmpty()) {
+        if (logs.isEmpty()) {
+            System.out.println("⚠️ [AI추천] mood(" + mood + ") 로그 없음 → fallbackByMood() 호출");
             return fallbackByMood(mood);
         }
 
-        // 4️⃣ 각 유저와의 유사도 계산 (Cosine)
-        Map<Long, Double> similarityMap = new HashMap<>();
-        for (Map.Entry<Long, Set<String>> entry : userFoodMap.entrySet()) {
-            Long otherUser = entry.getKey();
-            if (otherUser.equals(userId)) continue;
-            double similarity = cosineSimilarity(targetFoods, entry.getValue());
-            similarityMap.put(otherUser, similarity);
-        }
-
-        // 5️⃣ 상위 3명의 유사 유저 추출
-        List<Long> similarUsers = similarityMap.entrySet().stream()
-                .sorted(Map.Entry.<Long, Double>comparingByValue().reversed())
-                .limit(3)
-                .map(Map.Entry::getKey)
-                .toList();
-
-        // 6️⃣ 로그를 userId 기준으로 미리 그룹핑
+        // 2️⃣ 사용자별 음식 로그 그룹핑
         Map<Long, List<UserFoodLog>> logsByUser = logs.stream()
                 .collect(Collectors.groupingBy(UserFoodLog::getUserId));
 
-        // 7️⃣ 유사 유저의 동일 mood 음식만 모으기 (Map 그룹 접근)
-        List<String> candidateFoods = similarUsers.stream()
-                .flatMap(u -> logsByUser.getOrDefault(u, List.of()).stream())
-                .filter(l -> mood.equals(l.getMood()))
-                .map(UserFoodLog::getFoodName)
-                .toList();
+        // 3️⃣ 대상 사용자의 음식 집합
+        Set<String> targetFoods = logsByUser.getOrDefault(userId, List.of())
+                .stream().map(UserFoodLog::getFoodName).collect(Collectors.toSet());
 
-        if (candidateFoods.isEmpty()) {
+        if (targetFoods.isEmpty()) {
+            System.out.println("⚠️ 신규 유저 (id=" + userId + ") → mood별 인기 음식 fallback으로 대체");
             return fallbackByMood(mood);
         }
+        // 4️⃣ 각 사용자와의 유사도 계산
+        Map<Long, Double> similarityMap = new HashMap<>();
+        for (Map.Entry<Long, List<UserFoodLog>> entry : logsByUser.entrySet()) {
+            Long otherId = entry.getKey();
+            if (otherId.equals(userId)) continue;
 
-        // 8️⃣ 음식 등장 빈도 계산 후 상위 5개 선정
-        Map<String, Long> frequency = candidateFoods.stream()
-                .collect(Collectors.groupingBy(f -> f, Collectors.counting()));
+            Set<String> otherFoods = entry.getValue().stream()
+                    .map(UserFoodLog::getFoodName).collect(Collectors.toSet());
 
-        List<String> topFoods = frequency.entrySet().stream()
-                .sorted(Map.Entry.<String, Long>comparingByValue().reversed())
+            double similarity = cosineSimilarity(targetFoods, otherFoods);
+            if (similarity > 0.0) {
+                similarityMap.put(otherId, similarity);
+            }
+        }
+
+        // 5️⃣ 유사도 상위 3명 선택
+        List<Map.Entry<Long, Double>> topUsers = similarityMap.entrySet().stream()
+                .sorted(Map.Entry.<Long, Double>comparingByValue().reversed())
+                .limit(3)
+                .toList();
+
+        // 6️⃣ 가중치 기반 음식 점수 계산 (유사도 × 시간가중치)
+        Map<String, Double> weightedScores = new HashMap<>();
+        for (Map.Entry<Long, Double> entry : topUsers) {
+            Long otherId = entry.getKey();
+            double similarity = entry.getValue();
+
+            List<UserFoodLog> userLogs = logsByUser.get(otherId);
+            if (userLogs == null) continue;
+
+            for (UserFoodLog log : userLogs) {
+                long daysAgo = ChronoUnit.DAYS.between(log.getCreatedAt(), LocalDateTime.now());
+                double timeWeight = Math.exp(-0.05 * daysAgo);  // 최근일수록 가중치↑
+                double totalWeight = similarity * timeWeight;
+
+                weightedScores.merge(log.getFoodName(), totalWeight, Double::sum);
+            }
+        }
+
+        // 7️⃣ 상위 5개 음식 선택
+        List<String> topFoods = weightedScores.entrySet().stream()
+                .sorted(Map.Entry.<String, Double>comparingByValue().reversed())
                 .limit(5)
                 .map(Map.Entry::getKey)
                 .toList();
 
-        // 9️⃣ Kakao/Naver 이미지 매핑
+        // 8️⃣ DTO로 변환 (이미지 포함)
         List<FoodRecommendationDto> result = new ArrayList<>();
         for (String food : topFoods) {
             String imageUrl = kakaoApiService.fetchImageFromNaver(food);
             result.add(new FoodRecommendationDto(food, imageUrl));
         }
 
-        System.out.println("🧠 [AI 추천] userId=" + userId + " mood=" + mood + " → " + result.size() + "개 결과 반환");
         return result;
     }
 
