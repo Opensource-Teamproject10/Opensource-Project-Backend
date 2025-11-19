@@ -1,14 +1,11 @@
 package com.example.restaurant.config;
 
 import com.example.restaurant.entity.User;
-import com.example.restaurant.entity.UserFoodLog;
 import com.example.restaurant.repository.UserRepository;
-import com.example.restaurant.repository.UserFoodLogRepository;
 import jakarta.annotation.PostConstruct;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 
-import java.time.LocalDateTime;
 import java.util.*;
 
 @Component
@@ -16,9 +13,8 @@ import java.util.*;
 public class TestDataLoader {
 
     private final UserRepository userRepository;
-    private final UserFoodLogRepository userFoodLogRepository;
 
-    private static final List<String> MOODS = List.of("행복", "우울", "피곤", "스트레스", "기쁨");
+    private static final List<String> MOODS = List.of("행복", "우울","스트레스", "피곤","활기","로맨틱","편안","신남");
     private static final List<String> FOOD_POOL = List.of(
             "불고기", "비빔밥", "삼겹살", "김치찌개", "된장찌개",
             "순두부찌개", "닭발", "떡볶이", "초밥", "돈카츠",
@@ -31,13 +27,13 @@ public class TestDataLoader {
 
     @PostConstruct
     public void init() {
-        if (userRepository.count() > 0) return; // 이미 있으면 생략
+        if (userRepository.count() > 0) return; // 이미 데이터 있다면 생성 안 함
 
         Random random = new Random();
         List<User> users = new ArrayList<>();
 
-        // ✅ 1️⃣ 500명 사용자 생성
-        for (int i = 1; i <= 500; i++) {
+        // ✅ 200명 유저 생성
+        for (int i = 1; i <= 200; i++) {
             User user = new User();
             user.setName("user" + i);
             user.setEmail("user" + i + "@example.com");
@@ -47,29 +43,13 @@ public class TestDataLoader {
             user.setFavoriteFoodCategories(pickRandomSubset(FOOD_POOL, 3, random));
             user.setMood(MOODS.get(random.nextInt(MOODS.size())));
             user.setLastFoodType(FOOD_POOL.get(random.nextInt(FOOD_POOL.size())));
+
             users.add(user);
         }
+
         userRepository.saveAll(users);
 
-        // ✅ 2️⃣ 각 유저별 랜덤 음식 로그 생성 (약 20~60개)
-        List<UserFoodLog> logs = new ArrayList<>();
-        for (User user : users) {
-            int logCount = random.nextInt(40) + 20; // 20~60건
-
-            for (int j = 0; j < logCount; j++) {
-                UserFoodLog log = new UserFoodLog();
-                log.setUserId(user.getId());
-                log.setMood(MOODS.get(random.nextInt(MOODS.size())));
-                log.setFoodName(FOOD_POOL.get(random.nextInt(FOOD_POOL.size())));
-                log.setRegion(user.getRegion());
-                log.setCreatedAt(LocalDateTime.now().minusDays(random.nextInt(30)));
-                logs.add(log);
-            }
-        }
-
-        userFoodLogRepository.saveAll(logs);
-        System.out.println("✅ 테스트 데이터 삽입 완료: " +
-                users.size() + "명, " + logs.size() + "건");
+        System.out.println("✅ 테스트 데이터 삽입 완료: " + users.size() + "명 생성됨 (음식 로그 없음)");
     }
 
     /** 랜덤 부분집합 선택 */
