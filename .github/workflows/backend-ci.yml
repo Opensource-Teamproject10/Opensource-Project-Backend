@@ -1,7 +1,7 @@
 name: Backend CI
 
 on:
-  pull_request:
+  push:
     branches: [ "feature/Review" ]   # feature/Review 브랜치로 PR 올릴 때만 실행
 
 jobs:
