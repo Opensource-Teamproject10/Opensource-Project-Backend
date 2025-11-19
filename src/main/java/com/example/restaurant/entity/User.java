@@ -1,13 +1,15 @@
 package com.example.restaurant.entity;
 
 import jakarta.persistence.*;
-import lombok.Getter;
-import lombok.Setter;
+import lombok.*;
+import java.util.List;
 
 @Entity
-@Getter
-@Setter
+@Getter @Setter
+@NoArgsConstructor @AllArgsConstructor
+@Builder
 public class User {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -16,6 +18,12 @@ public class User {
     private String email;
     private String password;
 
-    private String mood;       // 현재 기분
-    private String foodType;   // 선호 음식 종류 (한식, 중식 등)
+    private String region;              // 선호 지역
+    private String pricePreference;     // 저렴 / 보통 / 비쌈
+
+    @ElementCollection(fetch = FetchType.EAGER)
+    private List<String> favoriteFoodCategories; // [한식, 양식, 중식 등]
+
+    private String mood;                // 최근 선택한 기분
+    private String lastFoodType;        // 최근 선택한 음식 카테고리
 }

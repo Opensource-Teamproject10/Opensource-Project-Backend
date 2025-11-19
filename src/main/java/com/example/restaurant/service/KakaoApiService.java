@@ -191,19 +191,43 @@ public class KakaoApiService {
             headers.set("X-Naver-Client-Secret", naverClientSecret);
 
             RestTemplate rest = new RestTemplate();
+            HttpEntity<Void> entity = new HttpEntity<>(headers);
+
+            ResponseEntity<String> response =
+                    rest.exchange(url, HttpMethod.GET, entity, String.class);
+
             ObjectMapper mapper = new ObjectMapper();
-            JsonNode items = mapper.readTree(rest.exchange(
-                    url, HttpMethod.GET, new HttpEntity<>(headers), String.class
-            ).getBody()).path("items");
+            JsonNode items = mapper.readTree(response.getBody()).path("items");
+
+            List<String> validImages = new ArrayList<>();
 
             for (JsonNode item : items) {
                 String link = item.path("link").asText();
-                if ((link.endsWith(".jpg") || link.endsWith(".png")) &&
-                        !link.contains("blog") && !link.contains("naver.net")) {
-                    return link;
+
+                // ✅ 확장자 / 도메인 필터링 강화
+                boolean isValidExt = link.matches(".*\\.(jpg|jpeg|png|webp)$");
+                boolean isSafeDomain = !(link.contains("blog")
+                        || link.contains("shopping")
+                        || link.contains("kin.naver.com")
+                        || link.contains("ssl.pstatic.net")
+                        || link.contains("news.naver.com"));
+
+                if (isValidExt && isSafeDomain) {
+                    validImages.add(link);
                 }
             }
-        } catch (Exception ignored) {}
-        return "https://images.unsplash.com/photo-1600891964599-f61ba0e24092";
+
+            // ✅ 랜덤 선택 (결과 다양화)
+            if (!validImages.isEmpty()) {
+                return validImages.get(new Random().nextInt(validImages.size()));
+            }
+
+        } catch (Exception e) {
+            System.out.println("⚠️ Naver 이미지 검색 실패: " + e.getMessage());
+        }
+
+        // ✅ fallback 이미지
+        return "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800";
     }
+
 }

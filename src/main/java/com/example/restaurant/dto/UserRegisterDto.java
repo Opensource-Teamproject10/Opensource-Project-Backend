@@ -1,9 +1,10 @@
 package com.example.restaurant.dto;
 
-import lombok.Getter;
-import lombok.Setter;
+import lombok.*;
 
 @Getter @Setter
+@NoArgsConstructor @AllArgsConstructor
+@Builder
 public class UserRegisterDto {
     private String name;
     private String email;
