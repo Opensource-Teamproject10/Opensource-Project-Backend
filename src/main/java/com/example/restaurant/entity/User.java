@@ -25,5 +25,5 @@ public class User {
     private List<String> favoriteFoodCategories; // [한식, 양식, 중식 등]
 
     private String mood;                // 최근 선택한 기분
-    private String lastFoodType;        // 최근 선택한 음식 카테고리
+
 }

@@ -36,13 +36,4 @@ public class RecommendController {
             @RequestParam String food) {
         return ResponseEntity.ok(recommendService.getRestaurantsByRegionAndFood(userId, region, food));
     }
-
-    /** ✅ 비슷한 유저 기반 AI 추천 */
-    @GetMapping("/ai")
-    public ResponseEntity<List<FoodRecommendationDto>> recommendAI(
-            @RequestParam Long userId,
-            @RequestParam String mood) {
-        List<FoodRecommendationDto> result = aiRecommendService.getAIRecommendations(userId, mood);
-        return ResponseEntity.ok(result);
-    }
 }

@@ -16,11 +16,7 @@ public class TestDataLoader {
 
     private static final List<String> MOODS = List.of("행복", "우울","스트레스", "피곤","활기","로맨틱","편안","신남");
     private static final List<String> FOOD_POOL = List.of(
-            "불고기", "비빔밥", "삼겹살", "김치찌개", "된장찌개",
-            "순두부찌개", "닭발", "떡볶이", "초밥", "돈카츠",
-            "우동", "라멘", "짜장면", "짬뽕", "탕수육",
-            "치킨", "피자", "햄버거", "파스타", "스테이크",
-            "샐러드", "샌드위치", "김밥", "제육볶음", "순대국"
+           "한식","중식","일식","양식","패스트푸드","분식","기타","디저트","아시안"
     );
     private static final List<String> REGIONS = List.of("서울", "부산", "대구", "인천", "광주", "대전", "울산");
     private static final List<String> PRICE_PREF = List.of("저렴", "보통", "비쌈");
@@ -41,9 +37,6 @@ public class TestDataLoader {
             user.setRegion(REGIONS.get(random.nextInt(REGIONS.size())));
             user.setPricePreference(PRICE_PREF.get(random.nextInt(PRICE_PREF.size())));
             user.setFavoriteFoodCategories(pickRandomSubset(FOOD_POOL, 3, random));
-            user.setMood(MOODS.get(random.nextInt(MOODS.size())));
-            user.setLastFoodType(FOOD_POOL.get(random.nextInt(FOOD_POOL.size())));
-
             users.add(user);
         }
 

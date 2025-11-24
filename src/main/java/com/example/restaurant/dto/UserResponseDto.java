@@ -14,5 +14,4 @@ public class UserResponseDto {
     private String pricePreference;
     private List<String> favoriteFoodCategories;
     private String mood;
-    private String lastFoodType;
 }

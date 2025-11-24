@@ -9,6 +9,8 @@ import org.springframework.boot.ApplicationRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.List;
 
 @Slf4j
@@ -29,15 +31,17 @@ public class LogAutoSeedRunner {
                 log.info("🍀 기존 로그 {}건 존재 → 자동생성 스킵", count);
                 return;
             }
+            // 2) JSON 결과 읽기
+            String json = Files.readString(Path.of("food_logs.json"));
 
-            log.info("🚀 서버 시작 → Gemma3 LLM으로 초기 음식 로그 생성 중...");
-
-            String json = generatorService.generateFoodLogs(1000);
+            // 3) JSON → 객체 변환
             List<UserFoodLog> logs = generatorService.parseJson(json);
 
+            // 4) DB 저장
             foodLogRepository.saveAll(logs);
 
-            log.info("✅ 초기 로그 {}건 저장 완료", logs.size());
+            log.info("✅ {}개 로그 저장 완료!", logs.size());
         };
     }
+
 }

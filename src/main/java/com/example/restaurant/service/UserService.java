@@ -37,14 +37,6 @@ public class UserService {
         return toResponse(user);
     }
 
-    public UserResponseDto updateMood(Long id, String mood, String foodType) {
-        User user = userRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("User not found"));
-        user.setMood(mood);
-        user.setLastFoodType(foodType);
-        userRepository.save(user);
-        return toResponse(user);
-    }
 
     public UserResponseDto getUser(Long id) {
         User user = userRepository.findById(id)
@@ -61,7 +53,6 @@ public class UserService {
                 .pricePreference(user.getPricePreference())
                 .favoriteFoodCategories(user.getFavoriteFoodCategories())
                 .mood(user.getMood())
-                .lastFoodType(user.getLastFoodType())
                 .build();
     }
 }
