@@ -81982,5 +81982,3045 @@
     "foodType": "디저트",
     "region": "광주",
     "createdAt": "2024-03-19 11:40:35"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2024-03-15 19:30:15"
+  },
+  {
+    "userId": 87,
+    "mood": "우울",
+    "foodName": "라면",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2024-03-14 22:10:45"
+  },
+  {
+    "userId": 45,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2024-03-13 18:00:20"
+  },
+  {
+    "userId": 198,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2024-03-12 10:45:30"
+  },
+  {
+    "userId": 2,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2024-03-11 08:15:00"
+  },
+  {
+    "userId": 111,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "대전",
+    "createdAt": "2024-03-10 20:00:00"
+  },
+  {
+    "userId": 63,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2024-03-09 13:00:00"
+  },
+  {
+    "userId": 179,
+    "mood": "신남",
+    "foodName": "김밥",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2024-03-08 17:00:00"
+  },
+  {
+    "userId": 23,
+    "mood": "행복",
+    "foodName": "닭갈비",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2024-03-07 21:00:00"
+  },
+  {
+    "userId": 98,
+    "mood": "우울",
+    "foodName": "짜장라면",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2024-03-06 23:00:00"
+  },
+  {
+    "userId": 15,
+    "mood": "스트레스",
+    "foodName": "훠궈",
+    "foodType": "중식",
+    "region": "대구",
+    "createdAt": "2024-03-05 16:00:00"
+  },
+  {
+    "userId": 5,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2024-03-04 09:30:00"
+  },
+  {
+    "userId": 188,
+    "mood": "활기",
+    "foodName": "단백질 쉐이크",
+    "foodType": "디저트",
+    "region": "대전",
+    "createdAt": "2024-03-03 11:00:00"
+  },
+  {
+    "userId": 31,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "울산",
+    "createdAt": "2024-03-02 19:00:00"
+  },
+  {
+    "userId": 164,
+    "mood": "편안",
+    "foodName": "비빔밥",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2024-03-01 14:00:00"
+  },
+  {
+    "userId": 72,
+    "mood": "신남",
+    "foodName": "치킨",
+    "foodType": "패스트푸드",
+    "region": "경기",
+    "createdAt": "2024-02-29 20:00:00"
+  },
+  {
+    "userId": 4,
+    "mood": "행복",
+    "foodName": "스테이크",
+    "foodType": "양식",
+    "region": "부산",
+    "createdAt": "2024-02-28 18:30:00"
+  },
+  {
+    "userId": 125,
+    "mood": "우울",
+    "foodName": "수제비",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2024-02-27 22:00:00"
+  },
+  {
+    "userId": 191,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "광주",
+    "createdAt": "2024-02-26 16:45:00"
+  },
+  {
+    "userId": 10,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2024-02-25 10:15:00"
+  },
+  {
+    "userId": 79,
+    "mood": "활기",
+    "foodName": "탄산수",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2024-02-24 09:00:00"
+  },
+  {
+    "userId": 147,
+    "mood": "로맨틱",
+    "foodName": "롤",
+    "foodType": "일식",
+    "region": "서울",
+    "createdAt": "2024-02-23 21:00:00"
+  },
+  {
+    "userId": 29,
+    "mood": "편안",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2024-02-22 13:30:00"
+  },
+  {
+    "userId": 168,
+    "mood": "신남",
+    "foodName": "새우튀김",
+    "foodType": "패스트푸드",
+    "region": "부산",
+    "createdAt": "2024-02-21 17:00:00"
+  },
+  {
+    "userId": 57,
+    "mood": "행복",
+    "foodName": "불고기",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2024-02-20 19:00:00"
+  },
+  {
+    "userId": 3,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "분식",
+    "region": "광주",
+    "createdAt": "2024-02-19 23:00:00"
+  },
+  {
+    "userId": 103,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2024-02-18 15:45:00"
+  },
+  {
+    "userId": 181,
+    "mood": "피곤",
+    "foodName": "미역국",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2024-02-17 10:00:00"
+  },
+  {
+    "userId": 7,
+    "mood": "활기",
+    "foodName": "에스프레소",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2024-02-16 08:30:00"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2024-04-20 19:35:12"
+  },
+  {
+    "userId": 45,
+    "mood": "우울",
+    "foodName": "라면",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2024-04-18 22:10:45"
+  },
+  {
+    "userId": 78,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2024-04-15 14:28:00"
+  },
+  {
+    "userId": 101,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2024-04-12 18:52:33"
+  },
+  {
+    "userId": 153,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2024-04-09 09:17:58"
+  },
+  {
+    "userId": 189,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "대전",
+    "createdAt": "2024-04-05 20:41:11"
+  },
+  {
+    "userId": 22,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2024-04-02 12:05:29"
+  },
+  {
+    "userId": 67,
+    "mood": "신남",
+    "foodName": "닭강정",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2024-03-30 16:30:00"
+  },
+  {
+    "userId": 91,
+    "mood": "행복",
+    "foodName": "통닭",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2024-03-27 21:47:55"
+  },
+  {
+    "userId": 145,
+    "mood": "우울",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2024-03-24 10:14:12"
+  },
+  {
+    "userId": 18,
+    "mood": "스트레스",
+    "foodName": "훠궈",
+    "foodType": "중식",
+    "region": "대구",
+    "createdAt": "2024-03-20 18:22:00"
+  },
+  {
+    "userId": 55,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2024-03-17 08:45:39"
+  },
+  {
+    "userId": 82,
+    "mood": "활기",
+    "foodName": "고구마",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2024-03-14 15:00:11"
+  },
+  {
+    "userId": 119,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "울산",
+    "createdAt": "2024-03-11 22:33:58"
+  },
+  {
+    "userId": 164,
+    "mood": "편안",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2024-03-08 11:21:00"
+  },
+  {
+    "userId": 33,
+    "mood": "신남",
+    "foodName": "김말이",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2024-03-05 19:55:44"
+  },
+  {
+    "userId": 71,
+    "mood": "행복",
+    "foodName": "양념갈비",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2024-03-02 14:10:22"
+  },
+  {
+    "userId": 109,
+    "mood": "우울",
+    "foodName": "카레라이스",
+    "foodType": "일식",
+    "region": "대구",
+    "createdAt": "2024-02-29 17:33:11"
+  },
+  {
+    "userId": 28,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "광주",
+    "createdAt": "2024-02-26 09:01:33"
+  },
+  {
+    "userId": 135,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2024-02-23 12:48:05"
+  },
+  {
+    "userId": 4,
+    "mood": "활기",
+    "foodName": "에너지드링크",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2024-02-20 16:25:49"
+  },
+  {
+    "userId": 177,
+    "mood": "로맨틱",
+    "foodName": "녹차빙수",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2024-02-17 21:00:18"
+  },
+  {
+    "userId": 98,
+    "mood": "편안",
+    "foodName": "계란찜",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2024-02-14 10:55:37"
+  },
+  {
+    "userId": 62,
+    "mood": "신남",
+    "foodName": "핫도그",
+    "foodType": "패스트푸드",
+    "region": "부산",
+    "createdAt": "2024-02-11 14:30:01"
+  },
+  {
+    "userId": 200,
+    "mood": "행복",
+    "foodName": "스테이크",
+    "foodType": "양식",
+    "region": "대구",
+    "createdAt": "2024-02-08 18:45:45"
+  },
+  {
+    "userId": 15,
+    "mood": "우울",
+    "foodName": "잔치국수",
+    "foodType": "분식",
+    "region": "광주",
+    "createdAt": "2024-02-05 09:15:22"
+  },
+  {
+    "userId": 192,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2024-02-02 20:30:10"
+  },
+  {
+    "userId": 74,
+    "mood": "피곤",
+    "foodName": "사골국",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2024-01-29 13:00:00"
+  },
+  {
+    "userId": 141,
+    "mood": "활기",
+    "foodName": "유기농 녹차",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2024-01-26 07:40:47"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:15"
+  },
+  {
+    "userId": 45,
+    "mood": "우울",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-08-10 14:00:45"
+  },
+  {
+    "userId": 78,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2025-08-05 20:15:22"
+  },
+  {
+    "userId": 101,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-08-01 09:00:10"
+  },
+  {
+    "userId": 124,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-07-28 16:45:58"
+  },
+  {
+    "userId": 147,
+    "mood": "로맨틱",
+    "foodName": "스시",
+    "foodType": "일식",
+    "region": "부산",
+    "createdAt": "2025-07-22 18:00:30"
+  },
+  {
+    "userId": 170,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-07-15 12:30:05"
+  },
+  {
+    "userId": 193,
+    "mood": "신남",
+    "foodName": "튀김",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-07-08 15:10:40"
+  },
+  {
+    "userId": 116,
+    "mood": "행복",
+    "foodName": "닭갈비",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-07-01 21:00:25"
+  },
+  {
+    "userId": 139,
+    "mood": "우울",
+    "foodName": "잔치국수",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-06-24 11:45:10"
+  },
+  {
+    "userId": 162,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "서울",
+    "createdAt": "2025-06-18 19:30:55"
+  },
+  {
+    "userId": 185,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-06-10 08:15:40"
+  },
+  {
+    "userId": 108,
+    "mood": "활기",
+    "foodName": "샐러드",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-06-03 14:00:20"
+  },
+  {
+    "userId": 131,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "광주",
+    "createdAt": "2025-05-30 17:30:15"
+  },
+  {
+    "userId": 154,
+    "mood": "편안",
+    "foodName": "비빔밥",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-05-24 19:00:00"
+  },
+  {
+    "userId": 177,
+    "mood": "신남",
+    "foodName": "떡볶이",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-05-18 12:45:50"
+  },
+  {
+    "userId": 100,
+    "mood": "행복",
+    "foodName": "스테이크",
+    "foodType": "양식",
+    "region": "서울",
+    "createdAt": "2025-05-11 21:15:35"
+  },
+  {
+    "userId": 123,
+    "mood": "우울",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2025-05-04 10:30:20"
+  },
+  {
+    "userId": 146,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "대구",
+    "createdAt": "2025-04-27 16:00:05"
+  },
+  {
+    "userId": 169,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-04-20 07:45:50"
+  },
+  {
+    "userId": 192,
+    "mood": "활기",
+    "foodName": "에스프레소",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2025-04-13 13:15:35"
+  },
+  {
+    "userId": 115,
+    "mood": "로맨틱",
+    "foodName": "티라미수",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-04-06 18:00:10"
+  },
+  {
+    "userId": 138,
+    "mood": "편안",
+    "foodName": "김치볶음밥",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-03-31 11:45:55"
+  },
+  {
+    "userId": 161,
+    "mood": "신남",
+    "foodName": "핫도그",
+    "foodType": "패스트푸드",
+    "region": "부산",
+    "createdAt": "2025-03-24 15:30:40"
+  },
+  {
+    "userId": 14,
+    "mood": "행복",
+    "foodName": "곱창",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-03-17 20:15:25"
+  },
+  {
+    "userId": 107,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-03-10 12:00:10"
+  },
+  {
+    "userId": 130,
+    "mood": "스트레스",
+    "foodName": "멘보샤",
+    "foodType": "중식",
+    "region": "울산",
+    "createdAt": "2025-03-03 17:45:00"
+  },
+  {
+    "userId": 153,
+    "mood": "피곤",
+    "foodName": "미역국",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-02-24 08:30:55"
+  },
+  {
+    "userId": 488,
+    "mood": "활기",
+    "foodName": "요거트",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-02-17 14:15:40"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:15"
+  },
+  {
+    "userId": 38,
+    "mood": "우울",
+    "foodName": "라면",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-07-22 22:10:45"
+  },
+  {
+    "userId": 75,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2025-09-01 14:20:30"
+  },
+  {
+    "userId": 112,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-08-28 09:05:10"
+  },
+  {
+    "userId": 101,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-09-18 11:40:00"
+  },
+  {
+    "userId": 156,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "울산",
+    "createdAt": "2025-08-05 18:55:20"
+  },
+  {
+    "userId": 119,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-07-10 13:15:50"
+  },
+  {
+    "userId": 105,
+    "mood": "신남",
+    "foodName": "김말이",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-09-25 16:00:05"
+  },
+  {
+    "userId": 18,
+    "mood": "행복",
+    "foodName": "후라이드치킨",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-07-03 20:45:35"
+  },
+  {
+    "userId": 53,
+    "mood": "우울",
+    "foodName": "잔치국수",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-08-11 11:30:20"
+  },
+  {
+    "userId": 89,
+    "mood": "스트레스",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "서울",
+    "createdAt": "2025-09-05 19:15:15"
+  },
+  {
+    "userId": 147,
+    "mood": "피곤",
+    "foodName": "닭죽",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-07-29 08:20:55"
+  },
+  {
+    "userId": 115,
+    "mood": "활기",
+    "foodName": "계란",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-09-10 09:50:40"
+  },
+  {
+    "userId": 172,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "부산",
+    "createdAt": "2025-08-20 17:30:00"
+  },
+  {
+    "userId": 138,
+    "mood": "편안",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-07-18 10:10:35"
+  },
+  {
+    "userId": 410,
+    "mood": "신남",
+    "foodName": "닭꼬치",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-09-20 21:05:10"
+  },
+  {
+    "userId": 47,
+    "mood": "행복",
+    "foodName": "갈비",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-01 14:00:45"
+  },
+  {
+    "userId": 91,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-07-25 16:45:30"
+  },
+  {
+    "userId": 156,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "울산",
+    "createdAt": "2025-08-18 20:30:15"
+  },
+  {
+    "userId": 198,
+    "mood": "피곤",
+    "foodName": "채소죽",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-09-08 07:55:00"
+  },
+  {
+    "userId": 132,
+    "mood": "활기",
+    "foodName": "고구마",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-08-25 12:10:45"
+  },
+  {
+    "userId": 183,
+    "mood": "로맨틱",
+    "foodName": "녹차빙수",
+    "foodType": "디저트",
+    "region": "부산",
+    "createdAt": "2025-08-10 19:00:25"
+  },
+  {
+    "userId": 151,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-07-05 18:55:40"
+  },
+  {
+    "userId": 125,
+    "mood": "신남",
+    "foodName": "츄러스",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-09-15 22:30:05"
+  },
+  {
+    "userId": 16,
+    "mood": "행복",
+    "foodName": "양념갈비",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-07-09 16:40:45"
+  },
+  {
+    "userId": 102,
+    "mood": "우울",
+    "foodName": "비빔국수",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2025-08-08 10:25:30"
+  },
+  {
+    "userId": 177,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "울산",
+    "createdAt": "2025-09-03 17:50:15"
+  },
+  {
+    "userId": 133,
+    "mood": "피곤",
+    "foodName": "미역죽",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-08-22 11:45:00"
+  },
+  {
+    "userId": 104,
+    "mood": "활기",
+    "foodName": "오렌지",
+    "foodType": "과일",
+    "region": "부산",
+    "createdAt": "2025-08-16 09:10:45"
+  },
+  {
+    "userId": 173,
+    "mood": "로맨틱",
+    "foodName": "에그타르트",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-07-20 21:30:25"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:15"
+  },
+  {
+    "userId": 45,
+    "mood": "우울",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-07-28 14:10:00"
+  },
+  {
+    "userId": 78,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2025-09-05 20:45:30"
+  },
+  {
+    "userId": 112,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-08-22 11:00:00"
+  },
+  {
+    "userId": 155,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2025-07-10 09:15:45"
+  },
+  {
+    "userId": 189,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "대전",
+    "createdAt": "2025-08-01 18:00:00"
+  },
+  {
+    "userId": 23,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-09-12 19:00:00"
+  },
+  {
+    "userId": 61,
+    "mood": "신남",
+    "foodName": "순대볶음",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-07-20 16:30:00"
+  },
+  {
+    "userId": 98,
+    "mood": "행복",
+    "foodName": "닭갈비",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-08-29 21:00:00"
+  },
+  {
+    "userId": 147,
+    "mood": "우울",
+    "foodName": "잔치국수",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-09-01 13:45:10"
+  },
+  {
+    "userId": 8,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "광주",
+    "createdAt": "2025-08-05 18:30:45"
+  },
+  {
+    "userId": 105,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-07-15 10:00:00"
+  },
+  {
+    "userId": 172,
+    "mood": "활기",
+    "foodName": "샐러드",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-08-18 08:45:30"
+  },
+  {
+    "userId": 5,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "서울",
+    "createdAt": "2025-09-22 20:15:00"
+  },
+  {
+    "userId": 139,
+    "mood": "편안",
+    "foodName": "비빔밥",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-07-29 17:00:00"
+  },
+  {
+    "userId": 191,
+    "mood": "신남",
+    "foodName": "닭꼬치",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-08-08 14:30:00"
+  },
+  {
+    "userId": 33,
+    "mood": "행복",
+    "foodName": "보쌈",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-09-15 19:45:15"
+  },
+  {
+    "userId": 87,
+    "mood": "우울",
+    "foodName": "라멘",
+    "foodType": "일식",
+    "region": "광주",
+    "createdAt": "2025-07-05 11:30:00"
+  },
+  {
+    "userId": 164,
+    "mood": "스트레스",
+    "foodName": "매운 볶음밥",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-08-20 16:00:45"
+  },
+  {
+    "userId": 4,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-07-22 09:15:00"
+  },
+  {
+    "userId": 118,
+    "mood": "활기",
+    "foodName": "에너지 드링크",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-09-08 10:00:30"
+  },
+  {
+    "userId": 150,
+    "mood": "로맨틱",
+    "foodName": "케이크",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-08-27 18:45:00"
+  },
+  {
+    "userId": 69,
+    "mood": "편안",
+    "foodName": "계란찜",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-07-18 12:30:00"
+  },
+  {
+    "userId": 182,
+    "mood": "신남",
+    "foodName": "튀김",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-09-03 15:15:00"
+  },
+  {
+    "userId": 21,
+    "mood": "행복",
+    "foodName": "갈매기살",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-08-11 20:30:45"
+  },
+  {
+    "userId": 93,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-07-30 14:00:00"
+  },
+  {
+    "userId": 141,
+    "mood": "스트레스",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "울산",
+    "createdAt": "2025-08-03 19:00:30"
+  },
+  {
+    "userId": 55,
+    "mood": "피곤",
+    "foodName": "미역국",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-07-08 08:00:00"
+  },
+  {
+    "userId": 178,
+    "mood": "활기",
+    "foodName": "탄산수",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-09-20 11:45:15"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:15"
+  },
+  {
+    "userId": 45,
+    "mood": "우울",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "경기",
+    "createdAt": "2025-08-02 14:10:22"
+  },
+  {
+    "userId": 98,
+    "mood": "스트레스",
+    "foodName": "마라탕",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2025-07-28 20:45:58"
+  },
+  {
+    "userId": 167,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-07-20 12:00:00"
+  },
+  {
+    "userId": 23,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2025-07-10 09:15:30"
+  },
+  {
+    "userId": 71,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "대전",
+    "createdAt": "2025-06-28 18:00:45"
+  },
+  {
+    "userId": 114,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-06-15 13:20:10"
+  },
+  {
+    "userId": 189,
+    "mood": "신남",
+    "foodName": "닭꼬치",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2025-06-01 21:00:00"
+  },
+  {
+    "userId": 5,
+    "mood": "행복",
+    "foodName": "치킨",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-05-30 19:00:15"
+  },
+  {
+    "userId": 102,
+    "mood": "우울",
+    "foodName": "라면",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-05-20 15:30:45"
+  },
+  {
+    "userId": 158,
+    "mood": "스트레스",
+    "foodName": "훠궈",
+    "foodType": "중식",
+    "region": "대구",
+    "createdAt": "2025-05-10 20:00:00"
+  },
+  {
+    "userId": 8,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-04-30 11:00:00"
+  },
+  {
+    "userId": 145,
+    "mood": "활기",
+    "foodName": "샐러드",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-04-20 08:30:15"
+  },
+  {
+    "userId": 63,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "울산",
+    "createdAt": "2025-04-10 19:00:00"
+  },
+  {
+    "userId": 192,
+    "mood": "편안",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-03-31 16:45:30"
+  },
+  {
+    "userId": 39,
+    "mood": "신남",
+    "foodName": "튀김",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-03-20 22:00:00"
+  },
+  {
+    "userId": 91,
+    "mood": "행복",
+    "foodName": "갈비",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-03-15 19:30:00"
+  },
+  {
+    "userId": 174,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-03-05 14:00:10"
+  },
+  {
+    "userId": 78,
+    "mood": "스트레스",
+    "foodName": "신라면",
+    "foodType": "분식",
+    "region": "광주",
+    "createdAt": "2025-02-28 20:30:00"
+  },
+  {
+    "userId": 11,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-02-20 12:00:00"
+  },
+  {
+    "userId": 161,
+    "mood": "활기",
+    "foodName": "에스프레소",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2025-02-10 09:00:00"
+  },
+  {
+    "userId": 42,
+    "mood": "로맨틱",
+    "foodName": "모밀",
+    "foodType": "일식",
+    "region": "서울",
+    "createdAt": "2025-01-31 18:30:00"
+  },
+  {
+    "userId": 180,
+    "mood": "편안",
+    "foodName": "비빔밥",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-01-20 13:00:00"
+  },
+  {
+    "userId": 56,
+    "mood": "신남",
+    "foodName": "떡볶이",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-01-10 21:00:00"
+  },
+  {
+    "userId": 133,
+    "mood": "행복",
+    "foodName": "소고기",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2024-12-31 19:00:00"
+  },
+  {
+    "userId": 85,
+    "mood": "우울",
+    "foodName": "짜장밥",
+    "foodType": "중식",
+    "region": "광주",
+    "createdAt": "2024-12-20 15:30:00"
+  },
+  {
+    "userId": 151,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2024-12-10 20:00:00"
+  },
+  {
+    "userId": 2,
+    "mood": "피곤",
+    "foodName": "북엇국",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2024-11-30 11:30:00"
+  },
+  {
+    "userId": 109,
+    "mood": "활기",
+    "foodName": "과일",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2024-11-20 08:00:00"
+  },
+  {
+    "userId": 1,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:15"
+  },
+  {
+    "userId": 2,
+    "mood": "우울",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-08-10 14:00:22"
+  },
+  {
+    "userId": 3,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "대구",
+    "createdAt": "2025-07-28 20:10:45"
+  },
+  {
+    "userId": 4,
+    "mood": "피곤",
+    "foodName": "닭죽",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-07-22 12:45:01"
+  },
+  {
+    "userId": 5,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "대전",
+    "createdAt": "2025-07-15 09:15:30"
+  },
+  {
+    "userId": 6,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "울산",
+    "createdAt": "2025-07-08 18:00:55"
+  },
+  {
+    "userId": 7,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-07-01 19:45:20"
+  },
+  {
+    "userId": 8,
+    "mood": "신남",
+    "foodName": "튀김",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-06-24 16:30:05"
+  },
+  {
+    "userId": 9,
+    "mood": "행복",
+    "foodName": "양념갈비",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-06-18 21:00:30"
+  },
+  {
+    "userId": 10,
+    "mood": "우울",
+    "foodName": "잔치국수",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-06-11 13:15:40"
+  },
+  {
+    "userId": 11,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "광주",
+    "createdAt": "2025-06-04 19:00:10"
+  },
+  {
+    "userId": 12,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-05-31 11:30:55"
+  },
+  {
+    "userId": 13,
+    "mood": "활기",
+    "foodName": "샐러드",
+    "foodType": "양식",
+    "region": "서울",
+    "createdAt": "2025-05-24 08:00:25"
+  },
+  {
+    "userId": 14,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "부산",
+    "createdAt": "2025-05-17 18:45:15"
+  },
+  {
+    "userId": 15,
+    "mood": "편안",
+    "foodName": "김치볶음밥",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-05-10 20:30:00"
+  },
+  {
+    "userId": 16,
+    "mood": "신남",
+    "foodName": "닭꼬치",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-05-03 16:15:45"
+  },
+  {
+    "userId": 17,
+    "mood": "행복",
+    "foodName": "치킨",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-04-26 19:00:30"
+  },
+  {
+    "userId": 18,
+    "mood": "우울",
+    "foodName": "짜장라면",
+    "foodType": "분식",
+    "region": "울산",
+    "createdAt": "2025-04-21 13:45:10"
+  },
+  {
+    "userId": 19,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "서울",
+    "createdAt": "2025-04-14 20:15:55"
+  },
+  {
+    "userId": 19,
+    "mood": "피곤",
+    "foodName": "북엇국",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-04-07 11:00:25"
+  },
+  {
+    "userId": 20,
+    "mood": "활기",
+    "foodName": "에스프레소",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-03-31 08:30:05"
+  },
+  {
+    "userId": 1,
+    "mood": "로맨틱",
+    "foodName": "모밀",
+    "foodType": "일식",
+    "region": "대구",
+    "createdAt": "2025-03-24 18:15:45"
+  },
+  {
+    "userId": 3,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-03-17 20:00:30"
+  },
+  {
+    "userId": 5,
+    "mood": "신남",
+    "foodName": "핫도그",
+    "foodType": "패스트푸드",
+    "region": "울산",
+    "createdAt": "2025-03-10 16:45:10"
+  },
+  {
+    "userId": 10,
+    "mood": "행복",
+    "foodName": "불고기",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-03-03 19:30:00"
+  },
+  {
+    "userId": 15,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-02-24 13:15:55"
+  },
+  {
+    "userId": 20,
+    "mood": "스트레스",
+    "foodName": "궁보족발",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-02-17 20:00:25"
+  },
+  {
+    "userId": 2,
+    "mood": "피곤",
+    "foodName": "미역국",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-02-10 11:30:05"
+  },
+  {
+    "userId": 12,
+    "mood": "활기",
+    "foodName": "코카콜라",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2025-02-03 08:15:45"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:15"
+  },
+  {
+    "userId": 78,
+    "mood": "우울",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-08-05 21:45:22"
+  },
+  {
+    "userId": 154,
+    "mood": "스트레스",
+    "foodName": "마라탕",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2025-07-28 14:10:08"
+  },
+  {
+    "userId": 20,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-07-20 10:00:30"
+  },
+  {
+    "userId": 91,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "대구",
+    "createdAt": "2025-07-12 08:20:55"
+  },
+  {
+    "userId": 33,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "서울",
+    "createdAt": "2025-07-05 18:00:10"
+  },
+  {
+    "userId": 112,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-06-29 12:30:40"
+  },
+  {
+    "userId": 189,
+    "mood": "신남",
+    "foodName": "닭꼬치",
+    "foodType": "분식",
+    "region": "울산",
+    "createdAt": "2025-06-22 16:45:05"
+  },
+  {
+    "userId": 5,
+    "mood": "행복",
+    "foodName": "치킨",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-06-15 20:15:30"
+  },
+  {
+    "userId": 137,
+    "mood": "우울",
+    "foodName": "잔치국수",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-06-08 14:00:00"
+  },
+  {
+    "userId": 88,
+    "mood": "스트레스",
+    "foodName": "신라면",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-06-01 17:30:25"
+  },
+  {
+    "userId": 42,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-05-25 09:10:45"
+  },
+  {
+    "userId": 167,
+    "mood": "활기",
+    "foodName": "그릭요거트",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2025-05-18 11:00:15"
+  },
+  {
+    "userId": 2,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "서울",
+    "createdAt": "2025-05-11 19:00:50"
+  },
+  {
+    "userId": 195,
+    "mood": "편안",
+    "foodName": "소고기 미역국",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-05-04 13:45:35"
+  },
+  {
+    "userId": 61,
+    "mood": "신남",
+    "foodName": "튀김",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-04-27 15:20:00"
+  },
+  {
+    "userId": 148,
+    "mood": "행복",
+    "foodName": "바비큐",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-04-20 18:55:40"
+  },
+  {
+    "userId": 23,
+    "mood": "우울",
+    "foodName": "라멘",
+    "foodType": "일식",
+    "region": "대구",
+    "createdAt": "2025-04-13 21:30:15"
+  },
+  {
+    "userId": 107,
+    "mood": "스트레스",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "광주",
+    "createdAt": "2025-04-06 16:05:50"
+  },
+  {
+    "userId": 172,
+    "mood": "피곤",
+    "foodName": "북엇국",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-03-30 08:40:25"
+  },
+  {
+    "userId": 15,
+    "mood": "활기",
+    "foodName": "샐러드",
+    "foodType": "양식",
+    "region": "서울",
+    "createdAt": "2025-03-23 12:15:00"
+  },
+  {
+    "userId": 98,
+    "mood": "로맨틱",
+    "foodName": "케이크",
+    "foodType": "디저트",
+    "region": "부산",
+    "createdAt": "2025-03-16 19:45:35"
+  },
+  {
+    "userId": 11,
+    "mood": "편안",
+    "foodName": "닭볶음탕",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-03-09 14:20:10"
+  },
+  {
+    "userId": 181,
+    "mood": "신남",
+    "foodName": "떡볶이",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-03-02 17:55:45"
+  },
+  {
+    "userId": 57,
+    "mood": "행복",
+    "foodName": "스테이크",
+    "foodType": "양식",
+    "region": "서울",
+    "createdAt": "2025-02-23 20:30:20"
+  },
+  {
+    "userId": 160,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-02-16 10:15:05"
+  },
+  {
+    "userId": 4,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "울산",
+    "createdAt": "2025-02-09 18:00:30"
+  },
+  {
+    "userId": 133,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-02-02 07:45:15"
+  },
+  {
+    "userId": 71,
+    "mood": "활기",
+    "foodName": "에스프레소",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-01-25 13:20:50"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:00"
+  },
+  {
+    "userId": 56,
+    "mood": "우울",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2025-08-02 21:15:00"
+  },
+  {
+    "userId": 91,
+    "mood": "스트레스",
+    "foodName": "마라탕",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2025-07-28 14:40:00"
+  },
+  {
+    "userId": 188,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-07-19 09:00:00"
+  },
+  {
+    "userId": 34,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2025-07-12 16:20:00"
+  },
+  {
+    "userId": 71,
+    "mood": "로맨틱",
+    "foodName": "스시",
+    "foodType": "일식",
+    "region": "광주",
+    "createdAt": "2025-07-05 20:00:00"
+  },
+  {
+    "userId": 152,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-06-28 18:00:00"
+  },
+  {
+    "userId": 49,
+    "mood": "신남",
+    "foodName": "닭꼬치",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2025-06-21 22:30:00"
+  },
+  {
+    "userId": 110,
+    "mood": "행복",
+    "foodName": "양념갈비",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-06-14 13:00:00"
+  },
+  {
+    "userId": 165,
+    "mood": "우울",
+    "foodName": "라멘",
+    "foodType": "일식",
+    "region": "대전",
+    "createdAt": "2025-06-07 10:00:00"
+  },
+  {
+    "userId": 23,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "경기",
+    "createdAt": "2025-05-31 17:45:00"
+  },
+  {
+    "userId": 88,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-05-24 08:30:00"
+  },
+  {
+    "userId": 200,
+    "mood": "활기",
+    "foodName": "샐러드",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-05-17 15:00:00"
+  },
+  {
+    "userId": 6,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "광주",
+    "createdAt": "2025-05-10 21:00:00"
+  },
+  {
+    "userId": 133,
+    "mood": "편안",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-05-03 19:15:00"
+  },
+  {
+    "userId": 97,
+    "mood": "신남",
+    "foodName": "떡볶이",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2025-04-26 23:00:00"
+  },
+  {
+    "userId": 41,
+    "mood": "행복",
+    "foodName": "치킨",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-04-19 18:45:00"
+  },
+  {
+    "userId": 179,
+    "mood": "우울",
+    "foodName": "비빔국수",
+    "foodType": "분식",
+    "region": "대전",
+    "createdAt": "2025-04-12 11:30:00"
+  },
+  {
+    "userId": 15,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "경기",
+    "createdAt": "2025-04-05 16:00:00"
+  },
+  {
+    "userId": 78,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-03-29 09:45:00"
+  },
+  {
+    "userId": 191,
+    "mood": "활기",
+    "foodName": "요거트",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-03-22 14:15:00"
+  },
+  {
+    "userId": 11,
+    "mood": "로맨틱",
+    "foodName": "티라미수",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2025-03-15 20:30:00"
+  },
+  {
+    "userId": 53,
+    "mood": "편안",
+    "foodName": "불고기",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-03-08 18:00:00"
+  },
+  {
+    "userId": 167,
+    "mood": "신남",
+    "foodName": "회",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-03-01 22:45:00"
+  },
+  {
+    "userId": 122,
+    "mood": "행복",
+    "foodName": "스테이크",
+    "foodType": "양식",
+    "region": "부산",
+    "createdAt": "2025-02-22 19:00:00"
+  },
+  {
+    "userId": 183,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-02-15 10:30:00"
+  },
+  {
+    "userId": 19,
+    "mood": "스트레스",
+    "foodName": "매운 짬뽕",
+    "foodType": "중식",
+    "region": "경기",
+    "createdAt": "2025-02-08 16:45:00"
+  },
+  {
+    "userId": 81,
+    "mood": "피곤",
+    "foodName": "해장국",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-02-01 08:15:00"
+  },
+  {
+    "userId": 145,
+    "mood": "활기",
+    "foodName": "커피",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-01-25 15:00:00"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:00"
+  },
+  {
+    "userId": 45,
+    "mood": "우울",
+    "foodName": "라면",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-07-22 22:15:00"
+  },
+  {
+    "userId": 88,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2025-09-01 18:45:00"
+  },
+  {
+    "userId": 15,
+    "mood": "피곤",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-10-10 11:00:00"
+  },
+  {
+    "userId": 210,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2025-08-28 09:10:00"
+  },
+  {
+    "userId": 63,
+    "mood": "로맨틱",
+    "foodName": "스시",
+    "foodType": "일식",
+    "region": "서울",
+    "createdAt": "2025-09-18 20:00:00"
+  },
+  {
+    "userId": 192,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-10-05 13:00:00"
+  },
+  {
+    "userId": 37,
+    "mood": "신남",
+    "foodName": "닭꼬치",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-08-03 17:45:00"
+  },
+  {
+    "userId": 111,
+    "mood": "행복",
+    "foodName": "치킨",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-09-25 21:10:00"
+  },
+  {
+    "userId": 178,
+    "mood": "우울",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "울산",
+    "createdAt": "2025-07-11 15:30:00"
+  },
+  {
+    "userId": 54,
+    "mood": "스트레스",
+    "foodName": "훠궈",
+    "foodType": "중식",
+    "region": "서울",
+    "createdAt": "2025-10-28 19:00:00"
+  },
+  {
+    "userId": 139,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-08-18 10:45:00"
+  },
+  {
+    "userId": 20,
+    "mood": "활기",
+    "foodName": "그릭요거트",
+    "foodType": "디저트",
+    "region": "대구",
+    "createdAt": "2025-09-08 08:00:00"
+  },
+  {
+    "userId": 76,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "부산",
+    "createdAt": "2025-10-15 18:15:00"
+  },
+  {
+    "userId": 167,
+    "mood": "편안",
+    "foodName": "김치볶음밥",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-08-01 12:30:00"
+  },
+  {
+    "userId": 41,
+    "mood": "신남",
+    "foodName": "튀김",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2025-09-21 16:00:00"
+  },
+  {
+    "userId": 98,
+    "mood": "행복",
+    "foodName": "바베큐",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-10-03 19:45:00"
+  },
+  {
+    "userId": 142,
+    "mood": "우울",
+    "foodName": "떡볶이",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-07-30 20:10:00"
+  },
+  {
+    "userId": 6,
+    "mood": "스트레스",
+    "foodName": "마라탕",
+    "foodType": "중식",
+    "region": "광주",
+    "createdAt": "2025-09-12 17:30:00"
+  },
+  {
+    "userId": 185,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-10-20 09:00:00"
+  },
+  {
+    "userId": 109,
+    "mood": "활기",
+    "foodName": "샐러드",
+    "foodType": "양식",
+    "region": "부산",
+    "createdAt": "2025-08-22 11:45:00"
+  },
+  {
+    "userId": 155,
+    "mood": "로맨틱",
+    "foodName": "티라미수",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2025-09-05 14:00:00"
+  },
+  {
+    "userId": 29,
+    "mood": "편안",
+    "foodName": "비빔밥",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-10-12 13:15:00"
+  },
+  {
+    "userId": 2,
+    "mood": "신남",
+    "foodName": "핫도그",
+    "foodType": "패스트푸드",
+    "region": "대구",
+    "createdAt": "2025-08-29 16:30:00"
+  },
+  {
+    "userId": 171,
+    "mood": "행복",
+    "foodName": "스테이크",
+    "foodType": "양식",
+    "region": "광주",
+    "createdAt": "2025-09-16 21:00:00"
+  },
+  {
+    "userId": 81,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-07-05 19:45:00"
+  },
+  {
+    "userId": 118,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2025-10-08 18:00:00"
+  },
+  {
+    "userId": 197,
+    "mood": "피곤",
+    "foodName": "선지국",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-09-28 10:30:00"
+  },
+  {
+    "userId": 50,
+    "mood": "활기",
+    "foodName": "요거트 스무디",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2025-08-06 08:45:00"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:10"
+  },
+  {
+    "userId": 45,
+    "mood": "우울",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-08-22 14:15:02"
+  },
+  {
+    "userId": 78,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2025-08-28 20:05:48"
+  },
+  {
+    "userId": 112,
+    "mood": "피곤",
+    "foodName": "닭죽",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-09-01 11:20:31"
+  },
+  {
+    "userId": 15,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2025-09-05 09:55:17"
+  },
+  {
+    "userId": 93,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "대전",
+    "createdAt": "2025-09-10 18:40:50"
+  },
+  {
+    "userId": 21,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-09-15 13:00:24"
+  },
+  {
+    "userId": 68,
+    "mood": "신남",
+    "foodName": "튀김",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2025-09-20 16:35:07"
+  },
+  {
+    "userId": 145,
+    "mood": "행복",
+    "foodName": "치킨",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-09-25 21:10:39"
+  },
+  {
+    "userId": 8,
+    "mood": "우울",
+    "foodName": "라면",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-10-01 15:45:12"
+  },
+  {
+    "userId": 191,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "대구",
+    "createdAt": "2025-10-07 19:20:55"
+  },
+  {
+    "userId": 33,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-10-12 10:05:30"
+  },
+  {
+    "userId": 57,
+    "mood": "활기",
+    "foodName": "고구마",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-10-18 08:40:02"
+  },
+  {
+    "userId": 172,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "울산",
+    "createdAt": "2025-10-24 17:15:45"
+  },
+  {
+    "userId": 129,
+    "mood": "편안",
+    "foodName": "비빔밥",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-11-01 12:50:18"
+  },
+  {
+    "userId": 7,
+    "mood": "신남",
+    "foodName": "떡볶이",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-11-07 14:25:52"
+  },
+  {
+    "userId": 168,
+    "mood": "행복",
+    "foodName": "바비큐",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-11-13 20:30:27"
+  },
+  {
+    "userId": 103,
+    "mood": "우울",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "대구",
+    "createdAt": "2025-11-19 16:05:01"
+  },
+  {
+    "userId": 25,
+    "mood": "스트레스",
+    "foodName": "닭갈비",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-11-25 18:40:35"
+  },
+  {
+    "userId": 188,
+    "mood": "피곤",
+    "foodName": "북엇국",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-11-28 09:15:10"
+  },
+  {
+    "userId": 61,
+    "mood": "활기",
+    "foodName": "오렌지주스",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2025-12-02 11:00:44"
+  },
+  {
+    "userId": 4,
+    "mood": "로맨틱",
+    "foodName": "카레",
+    "foodType": "일식",
+    "region": "서울",
+    "createdAt": "2025-12-07 19:45:29"
+  },
+  {
+    "userId": 156,
+    "mood": "편안",
+    "foodName": "계란찜",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-12-13 13:20:03"
+  },
+  {
+    "userId": 11,
+    "mood": "신남",
+    "foodName": "핫도그",
+    "foodType": "패스트푸드",
+    "region": "부산",
+    "createdAt": "2025-12-18 15:55:37"
+  },
+  {
+    "userId": 3,
+    "mood": "행복",
+    "foodName": "스테이크",
+    "foodType": "양식",
+    "region": "대구",
+    "createdAt": "2025-12-22 21:10:12"
+  },
+  {
+    "userId": 141,
+    "mood": "우울",
+    "foodName": "곰탕",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-12-28 17:45:55"
+  },
+  {
+    "userId": 89,
+    "mood": "스트레스",
+    "foodName": "탄탄면",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2025-12-30 10:10:20"
+  },
+  {
+    "userId": 198,
+    "mood": "피곤",
+    "foodName": "미역국",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-01-02 12:50:05"
+  },
+  {
+    "userId": 73,
+    "mood": "활기",
+    "foodName": "에너지드링크",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-01-07 08:30:40"
+  },
+  {
+    "userId": 179,
+    "mood": "로맨틱",
+    "foodName": "녹차빙수",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-01-10 16:15:24"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:00"
+  },
+  {
+    "userId": 55,
+    "mood": "우울",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-08-05 14:15:22"
+  },
+  {
+    "userId": 98,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2025-07-28 20:40:11"
+  },
+  {
+    "userId": 145,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-07-22 12:00:00"
+  },
+  {
+    "userId": 20,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2025-08-10 09:00:30"
+  },
+  {
+    "userId": 77,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "광주",
+    "createdAt": "2025-08-01 18:00:00"
+  },
+  {
+    "userId": 33,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-07-29 19:00:10"
+  },
+  {
+    "userId": 188,
+    "mood": "신남",
+    "foodName": "만두튀김",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-08-08 16:45:30"
+  },
+  {
+    "userId": 62,
+    "mood": "행복",
+    "foodName": "닭갈비",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-08-03 21:10:00"
+  },
+  {
+    "userId": 115,
+    "mood": "우울",
+    "foodName": "짜장라면",
+    "foodType": "중식",
+    "region": "경기",
+    "createdAt": "2025-07-25 13:30:15"
+  },
+  {
+    "userId": 191,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "서울",
+    "createdAt": "2025-08-12 18:20:40"
+  },
+  {
+    "userId": 44,
+    "mood": "피곤",
+    "foodName": "닭죽",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-07-31 10:10:00"
+  },
+  {
+    "userId": 88,
+    "mood": "활기",
+    "foodName": "프로틴 쉐이크",
+    "foodType": "디저트",
+    "region": "대구",
+    "createdAt": "2025-08-06 07:30:00"
+  },
+  {
+    "userId": 166,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "광주",
+    "createdAt": "2025-08-14 20:00:00"
+  },
+  {
+    "userId": 22,
+    "mood": "편안",
+    "foodName": "비빔밥",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-07-27 17:00:10"
+  },
+  {
+    "userId": 150,
+    "mood": "신남",
+    "foodName": "떡볶이",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-08-04 15:00:00"
+  },
+  {
+    "userId": 95,
+    "mood": "행복",
+    "foodName": "치킨",
+    "foodType": "패스트푸드",
+    "region": "서울",
+    "createdAt": "2025-08-09 22:00:00"
+  },
+  {
+    "userId": 5,
+    "mood": "우울",
+    "foodName": "라멘",
+    "foodType": "일식",
+    "region": "대구",
+    "createdAt": "2025-07-20 11:00:00"
+  },
+  {
+    "userId": 178,
+    "mood": "스트레스",
+    "foodName": "매운 탕수육",
+    "foodType": "중식",
+    "region": "울산",
+    "createdAt": "2025-08-11 19:50:00"
+  },
+  {
+    "userId": 133,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-08-02 08:30:00"
+  },
+  {
+    "userId": 102,
+    "mood": "활기",
+    "foodName": "에너지 드링크",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-07-23 09:00:00"
+  },
+  {
+    "userId": 3,
+    "mood": "로맨틱",
+    "foodName": "티라미수",
+    "foodType": "디저트",
+    "region": "부산",
+    "createdAt": "2025-07-18 19:00:00"
+  },
+  {
+    "userId": 149,
+    "mood": "편안",
+    "foodName": "김치볶음밥",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-08-07 18:40:00"
+  },
+  {
+    "userId": 181,
+    "mood": "신남",
+    "foodName": "감자튀김",
+    "foodType": "패스트푸드",
+    "region": "대구",
+    "createdAt": "2025-08-15 16:00:00"
+  },
+  {
+    "userId": 71,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-07-21 20:15:30"
+  },
+  {
+    "userId": 49,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-08-03 13:00:10"
+  },
+  {
+    "userId": 162,
+    "mood": "스트레스",
+    "foodName": "신라면",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2025-08-12 22:30:00"
+  },
+  {
+    "userId": 66,
+    "mood": "피곤",
+    "foodName": "계란죽",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-07-24 10:00:00"
+  },
+  {
+    "userId": 110,
+    "mood": "활기",
+    "foodName": "탄산수",
+    "foodType": "디저트",
+    "region": "경기",
+    "createdAt": "2025-08-09 11:00:00"
+  },
+  {
+    "userId": 195,
+    "mood": "로맨틱",
+    "foodName": "녹차 케이크",
+    "foodType": "디저트",
+    "region": "대구",
+    "createdAt": "2025-08-15 18:45:00"
+  },
+  {
+    "userId": 12,
+    "mood": "행복",
+    "foodName": "삼겹살",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-08-15 19:30:45"
+  },
+  {
+    "userId": 45,
+    "mood": "우울",
+    "foodName": "김치찌개",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-08-10 21:15:22"
+  },
+  {
+    "userId": 78,
+    "mood": "스트레스",
+    "foodName": "마파두부",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2025-08-05 13:00:10"
+  },
+  {
+    "userId": 112,
+    "mood": "피곤",
+    "foodName": "갈비탕",
+    "foodType": "한식",
+    "region": "대구",
+    "createdAt": "2025-07-28 09:45:35"
+  },
+  {
+    "userId": 15,
+    "mood": "활기",
+    "foodName": "아메리카노",
+    "foodType": "디저트",
+    "region": "광주",
+    "createdAt": "2025-07-25 16:20:50"
+  },
+  {
+    "userId": 91,
+    "mood": "로맨틱",
+    "foodName": "스키야키",
+    "foodType": "일식",
+    "region": "대전",
+    "createdAt": "2025-07-20 20:00:00"
+  },
+  {
+    "userId": 23,
+    "mood": "편안",
+    "foodName": "된장찌개",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-07-15 12:30:15"
+  },
+  {
+    "userId": 56,
+    "mood": "신남",
+    "foodName": "김말이",
+    "foodType": "분식",
+    "region": "서울",
+    "createdAt": "2025-07-08 18:45:00"
+  },
+  {
+    "userId": 189,
+    "mood": "행복",
+    "foodName": "치킨",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-07-01 22:00:30"
+  },
+  {
+    "userId": 8,
+    "mood": "우울",
+    "foodName": "짜장면",
+    "foodType": "중식",
+    "region": "부산",
+    "createdAt": "2025-06-25 14:10:45"
+  },
+  {
+    "userId": 142,
+    "mood": "스트레스",
+    "foodName": "훠궈",
+    "foodType": "중식",
+    "region": "대구",
+    "createdAt": "2025-06-20 19:00:00"
+  },
+  {
+    "userId": 37,
+    "mood": "피곤",
+    "foodName": "죽",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-06-15 08:30:10"
+  },
+  {
+    "userId": 166,
+    "mood": "활기",
+    "foodName": "샐러드",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-06-10 11:00:00"
+  },
+  {
+    "userId": 2,
+    "mood": "로맨틱",
+    "foodName": "파스타",
+    "foodType": "양식",
+    "region": "울산",
+    "createdAt": "2025-06-05 17:45:30"
+  },
+  {
+    "userId": 101,
+    "mood": "편안",
+    "foodName": "소고기 미역국",
+    "foodType": "한식",
+    "region": "서울",
+    "createdAt": "2025-05-31 20:15:00"
+  },
+  {
+    "userId": 64,
+    "mood": "신남",
+    "foodName": "닭꼬치",
+    "foodType": "분식",
+    "region": "경기",
+    "createdAt": "2025-05-25 13:00:45"
+  },
+  {
+    "userId": 195,
+    "mood": "행복",
+    "foodName": "바비큐",
+    "foodType": "한식",
+    "region": "부산",
+    "createdAt": "2025-05-20 19:30:10"
+  },
+  {
+    "userId": 11,
+    "mood": "우울",
+    "foodName": "라면",
+    "foodType": "분식",
+    "region": "대구",
+    "createdAt": "2025-05-15 22:00:00"
+  },
+  {
+    "userId": 4,
+    "mood": "스트레스",
+    "foodName": "짬뽕",
+    "foodType": "중식",
+    "region": "광주",
+    "createdAt": "2025-05-10 15:45:20"
+  },
+  {
+    "userId": 178,
+    "mood": "피곤",
+    "foodName": "콩나물국밥",
+    "foodType": "한식",
+    "region": "대전",
+    "createdAt": "2025-05-05 09:15:00"
+  },
+  {
+    "userId": 52,
+    "mood": "활기",
+    "foodName": "에스프레소",
+    "foodType": "디저트",
+    "region": "울산",
+    "createdAt": "2025-04-30 17:00:10"
+  },
+  {
+    "userId": 133,
+    "mood": "로맨틱",
+    "foodName": "롤",
+    "foodType": "일식",
+    "region": "서울",
+    "createdAt": "2025-04-25 11:30:45"
+  },
+  {
+    "userId": 70,
+    "mood": "편안",
+    "foodName": "비빔밥",
+    "foodType": "한식",
+    "region": "경기",
+    "createdAt": "2025-04-20 19:00:00"
+  },
+  {
+    "userId": 14,
+    "mood": "신남",
+    "foodName": "튀김",
+    "foodType": "분식",
+    "region": "부산",
+    "createdAt": "2025-04-15 14:30:15"
+  },
+  {
+    "userId": 181,
+    "mood": "행복",
+    "foodName": "스테이크",
+    "foodType": "양식",
+    "region": "대구",
+    "createdAt": "2025-04-10 21:00:00"
+  },
+  {
+    "userId": 29,
+    "mood": "우울",
+    "foodName": "칼국수",
+    "foodType": "한식",
+    "region": "광주",
+    "createdAt": "2025-04-05 10:45:30"
+  },
+  {
+    "userId": 98,
+    "mood": "스트레스",
+    "foodName": "마라탕",
+    "foodType": "중식",
+    "region": "대전",
+    "createdAt": "2025-03-31 16:00:00"
+  },
+  {
+    "userId": 3,
+    "mood": "피곤",
+    "foodName": "미역국",
+    "foodType": "한식",
+    "region": "울산",
+    "createdAt": "2025-03-25 08:15:10"
+  },
+  {
+    "userId": 161,
+    "mood": "활기",
+    "foodName": "그린티 라떼",
+    "foodType": "디저트",
+    "region": "서울",
+    "createdAt": "2025-03-20 13:00:45"
   }
 ]

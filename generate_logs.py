@@ -34,7 +34,8 @@ TEMPLATE = """
 - 편안: 집밥류 증가
 - 신남: 튀김류, 분식, 패스트푸드 증가
 - JSON 배열만 출력
-- createdAt은 최근 180일 랜덤
+- createdAt은 **2025년 11월 기준 최근 3개월(90일) 안에서 랜덤**
+- userid 1~200사이 범위를 꼭 지켜줘
 """
 
 def generate_logs(count):
@@ -66,7 +67,7 @@ def save_logs(logs, path="food_logs.json"):
 
 if __name__ == "__main__":
     import sys
-    total_count = int(sys.argv[1]) if len(sys.argv) > 1 else 2000
+    total_count = int(sys.argv[1]) if len(sys.argv) > 1 else 5000
 
     loops = (total_count + CHUNK - 1) // CHUNK
     print(f"[Python] 총 {total_count}개 생성 → {CHUNK}개씩 {loops}번 요청")
