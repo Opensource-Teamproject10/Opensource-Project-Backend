@@ -3,6 +3,7 @@ name: Docker Image Build
 on:
   push:
     branches: [ feature/server ]
+  workflow_dispatch:
 
 jobs:
   docker-build:
