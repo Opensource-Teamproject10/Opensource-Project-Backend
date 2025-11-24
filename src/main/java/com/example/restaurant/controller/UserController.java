@@ -31,13 +31,4 @@ public class UserController {
         return ResponseEntity.ok(userService.getUser(id));
     }
 
-    // 현재 기분 + 음식 카테고리 선택
-    @PostMapping("/{id}/mood")
-    public ResponseEntity<UserResponseDto> updateMood(
-            @PathVariable Long id,
-            @RequestParam String mood,
-            @RequestParam String foodType
-    ) {
-        return ResponseEntity.ok(userService.updateMood(id, mood, foodType));
-    }
 }

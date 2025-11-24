@@ -18,7 +18,7 @@ public class LLMClient {
 
     public String generate(String prompt) {
         Map<String, Object> body = new HashMap<>();
-        body.put("model", "llama3.1:8b");
+        body.put("model", "gemma3:12b");
         body.put("prompt", prompt);
         body.put("stream", false);
 

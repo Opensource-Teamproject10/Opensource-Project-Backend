@@ -17,7 +17,7 @@ import java.util.concurrent.Executors;
 
 @Service
 @RequiredArgsConstructor
-public class RecommendService {
+public class    RecommendService {
 
     private final UserRepository userRepository;
     private final RestaurantRepository restaurantRepository;
@@ -34,6 +34,7 @@ public class RecommendService {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new RuntimeException("User not found"));
 
+        user.setMood(mood);
         long totalLogCount = userFoodLogRepository.count();   // ✅ DB 전체 로그 수
 
         // 1️⃣ DB 전체 로그가 없는 경우 (시스템 초기 상태)
@@ -42,7 +43,7 @@ public class RecommendService {
             return basicRecommend(mood, foodType);
         }
 
-        return aiRecommendService.getAIRecommendations(userId, mood);
+        return aiRecommendService.getAIRecommendations(userId, mood, foodType);
     }
 
     /**
@@ -56,10 +57,15 @@ public class RecommendService {
         executor.submit(() -> {
             try {
                 User user = userRepository.findById(userId).orElseThrow();
+
+                String foodType = userFoodLogRepository.findFirstByFoodName(food)
+                        .map(UserFoodLog::getFoodType)
+                        .orElse("기타");
                 UserFoodLog log = UserFoodLog.builder()
                         .userId(user.getId())
                         .mood(user.getMood())
                         .foodName(food)
+                        .foodType(foodType)
                         .region(region)
                         .createdAt(LocalDateTime.now())
                         .build();
@@ -106,7 +112,7 @@ public class RecommendService {
         List<FoodRecommendationDto> result = new ArrayList<>();
         for (String food : foodNames) {
             String imageUrl = kakaoApiService.fetchImageFromNaver(food);
-            result.add(new FoodRecommendationDto(food, imageUrl));
+            result.add(new FoodRecommendationDto(food, imageUrl,foodType));
         }
 
         return result;
