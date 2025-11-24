@@ -20,7 +20,9 @@ jobs:
           distribution: 'temurin'
 
       - name: Grant execute permission for Gradle
+        working-directory: ./feature/server
         run: chmod +x gradlew
 
       - name: Build and test
+        working-directory: ./feature/server
         run: ./gradlew build
