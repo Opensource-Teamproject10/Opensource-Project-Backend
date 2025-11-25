@@ -35,10 +35,10 @@ public class SecurityConfig {
             .authorizeHttpRequests(authorize -> authorize
                 // ✅ /api/user/register 와 /api/user/login 은 누구나 접근 허용
                 // (이 설정이 302 Found 오류를 해결합니다)
-                .requestMatchers("/api/user/register", "/api/user/login").permitAll() 
+                .requestMatchers("/api/user/register", "/api/user/login", "/api/review-profile/**").permitAll() 
                 
                 // (참고: /me, /profile 등은 나중에 .authenticated()로 변경해야 합니다)
-                .requestMatchers("/api/user/me", "/api/user/profile").permitAll() 
+                .requestMatchers("/api/user/me", "/api/user/profile", "/api/review-profile/**").permitAll() 
                 
                 // 그 외 모든 요청도 일단 허용 (개발 초기 단계)
                 .anyRequest().permitAll() 
