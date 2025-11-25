@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 @Entity
@@ -13,25 +14,35 @@ public class Review {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;   // review_id
+    private Long id;
 
-    @ManyToOne(fetch = FetchType.LAZY) // review N개가 1개의 User를 참조
-    @JoinColumn(name = "user_id") // User.id(FK)
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "user_id")
     private User user;
 
-    @Column(columnDefinition = "TEXT")
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "restaurant_id")
+    private Restaurant restaurant;
+
     private String content;
 
+    private Integer rating;
+
+    private String visitedDate;
+
+    private Integer likes = 0;
+
     private LocalDateTime createdAt;
+
     private LocalDateTime updatedAt;
 
-    @PrePersist //insert가 되기전에 자동으로 실행된다.
+    @PrePersist
     public void created() {
         this.createdAt = LocalDateTime.now();
         this.updatedAt = LocalDateTime.now();
     }
 
-    @PreUpdate //update시 자동실행
+    @PreUpdate
     public void updated() {
         this.updatedAt = LocalDateTime.now();
     }
