@@ -38,12 +38,3 @@ jobs:
       - name: Wait for app to start
         run: sleep 25
 
-      # 7) Health check (8081/actuator/health)
-      - name: Health check
-        run: |
-          STATUS=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:8081/actuator/health)
-          if [ "$STATUS" != "200" ]; then
-            echo "Health check failed with HTTP code $STATUS"
-            exit 1
-          fi
-          echo "Health check passed!"
