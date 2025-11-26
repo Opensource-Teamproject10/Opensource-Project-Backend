@@ -72,3 +72,8 @@ Thumbs.db
 *.log
 logs/
 tmp/
+
+# Allow gradle wrapper scripts
+!/gradlew
+!/gradlew.bat
+!/gradle/wrapper/**

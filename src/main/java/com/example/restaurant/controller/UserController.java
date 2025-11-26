@@ -16,14 +16,14 @@ import java.util.Map;
 import java.util.Optional;
 
 @RestController
-@RequestMapping("/api/user")
+@RequestMapping("/api/user")  // prefix 유지
 @RequiredArgsConstructor
 public class UserController {
 
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
 
-    // 회원가입 + 로그인 (토큰 생성 포함)
+    // 회원가입 + 로그인 (토큰 생성)
     @PostMapping("/register")
     public ResponseEntity<?> registerAndLogin(@RequestBody UserRegisterDto dto) {
 
@@ -53,6 +53,7 @@ public class UserController {
     // 로그인
     @PostMapping("/login")
     public ResponseEntity<?> login(@RequestBody UserLoginDto dto) {
+
         Optional<User> optionalUser = userRepository.findByEmail(dto.getEmail());
 
         if (optionalUser.isEmpty()) {
@@ -70,7 +71,7 @@ public class UserController {
         return ResponseEntity.ok(Map.of("token", token));
     }
 
-    // 프로필 업데이트 (기분 + 음식)
+    // 프로필 업데이트
     @PostMapping("/profile")
     public ResponseEntity<?> updateProfile(
             @RequestHeader("Authorization") String authHeader,
@@ -84,23 +85,32 @@ public class UserController {
         }
 
         Optional<User> optionalUser = userRepository.findById(userId);
+
         if (optionalUser.isEmpty()) {
             return ResponseEntity.status(404).body("User not found");
         }
 
         User user = optionalUser.get();
+
         user.setMood(dto.getMood());
         user.setFoodType(dto.getFoodType());
 
         User updated = userRepository.save(user);
+
         return ResponseEntity.ok(new UserResponseDto(
-                updated.getId(), updated.getName(), updated.getEmail(), updated.getMood(), updated.getFoodType()
+                updated.getId(),
+                updated.getName(),
+                updated.getEmail(),
+                updated.getMood(),
+                updated.getFoodType()
         ));
     }
 
     // 내 정보 조회
     @GetMapping("/me")
-    public ResponseEntity<UserResponseDto> getMyUser(@RequestHeader("Authorization") String authHeader) {
+    public ResponseEntity<UserResponseDto> getMyUser(
+            @RequestHeader("Authorization") String authHeader
+    ) {
         Long userId;
         try {
             userId = JWTUtil.getUserIdFromToken(authHeader);
@@ -110,7 +120,11 @@ public class UserController {
 
         return userRepository.findById(userId)
                 .map(user -> ResponseEntity.ok(new UserResponseDto(
-                        user.getId(), user.getName(), user.getEmail(), user.getMood(), user.getFoodType()
+                        user.getId(),
+                        user.getName(),
+                        user.getEmail(),
+                        user.getMood(),
+                        user.getFoodType()
                 )))
                 .orElse(ResponseEntity.status(404).build());
     }
