@@ -1,10 +1,11 @@
 package com.example.restaurant.dto;
 
-import lombok.AllArgsConstructor;
-import lombok.Getter;
+import lombok.*;
 
-@Getter
+@Getter @Setter
+@NoArgsConstructor
 @AllArgsConstructor
+@Builder
 public class UserResponseDto {
     private Long id;
     private String name;

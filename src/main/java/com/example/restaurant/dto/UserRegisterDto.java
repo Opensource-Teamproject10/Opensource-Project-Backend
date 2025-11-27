@@ -1,11 +1,12 @@
 package com.example.restaurant.dto;
 
+import lombok.*;
 import java.util.List;
 
-import lombok.Getter;
-import lombok.Setter;
-
 @Getter @Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class UserRegisterDto {
     private String name;
     private String email;
