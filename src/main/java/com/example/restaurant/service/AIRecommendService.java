@@ -136,23 +136,32 @@ public class AIRecommendService {
     private double userProfileSimilarity(User a, User b) {
         double score = 0.0;
 
-        if (Objects.equals(a.getRegion(), b.getRegion())) score += 0.4;
+        if (Objects.equals(a.getPreferredArea(), b.getPreferredArea()))
+            score += 0.4;
 
-        if (Objects.equals(a.getPricePreference(), b.getPricePreference())) score += 0.3;
+        if (Objects.equals(a.getPriceRange(), b.getPriceRange()))
+            score += 0.3;
 
-        if (a.getFavoriteFoodCategories() != null && b.getFavoriteFoodCategories() != null) {
-            Set<String> setA = new HashSet<>(a.getFavoriteFoodCategories());
-            Set<String> setB = new HashSet<>(b.getFavoriteFoodCategories());
+        // foodCategories = "한식,중식,양식"
+        Set<String> setA = parseCategories(a.getFoodCategories());
+        Set<String> setB = parseCategories(b.getFoodCategories());
 
+        if (!setA.isEmpty() && !setB.isEmpty()) {
             int inter = 0;
             for (String s : setA) if (setB.contains(s)) inter++;
 
-            if (!setA.isEmpty() && !setB.isEmpty())
-                score += (0.3 * inter) / Math.sqrt(setA.size() * setB.size());
+            score += (0.3 * inter) / Math.sqrt(setA.size() * setB.size());
         }
 
         return score;
     }
+
+    private Set<String> parseCategories(String categories) {
+        if (categories == null || categories.isBlank()) return Set.of();
+        String[] arr = categories.split(",");
+        return new HashSet<>(Arrays.asList(arr));
+    }
+
 
     /**
      * 음식 기반 유사도
