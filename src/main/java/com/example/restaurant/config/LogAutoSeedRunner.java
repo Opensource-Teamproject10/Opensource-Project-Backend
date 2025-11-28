@@ -9,6 +9,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Profile;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -17,6 +18,7 @@ import java.util.List;
 @Slf4j
 @Configuration
 @RequiredArgsConstructor
+@Profile("!test")
 public class LogAutoSeedRunner {
 
     private final FoodLogGeneratorService generatorService;
@@ -24,6 +26,7 @@ public class LogAutoSeedRunner {
     private final UserRepository userRepository;   // ⭐ 추가
 
     @Bean
+
     public ApplicationRunner autoSeedLogs() {
         return args -> {
 
