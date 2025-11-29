@@ -19,22 +19,24 @@ public class User {
     private String password;
 
     // =====================
-    // ⭐ develop 기반 필드
+    // Mood / Preference
     // =====================
-    private String mood = "";         // 현재 기분
-    private String foodType = "";     // 선호 음식 종류
-    private String foodCategories;    // 선호 음식 카테고리(문자열)
-    private String preferredArea;     // 선호 지역
-    private String priceRange;        // 선호 가격대
+    private String mood = "";
+    private String foodType = "";
+
+    // ⭐ 이름 변경
+    private String region;
+    private String pricePreference;
+    private String favoriteFoodCategories;
 
     // =====================
-    // ⭐ feature/Review 기능 필드
+    // Review Stats
     // =====================
-    private int level = 0;            // 등급 레벨
-    private int xp = 0;               // 경험치
-    private int reviewCount = 0;      // 리뷰 수
-    private int likeCount = 0;        // 좋아요 수
-    private int trustScore = 0;       // 신뢰도 점수
+    private int level = 0;
+    private int xp = 0;
+    private int reviewCount = 0;
+    private int likeCount = 0;
+    private int trustScore = 0;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "rank_id")

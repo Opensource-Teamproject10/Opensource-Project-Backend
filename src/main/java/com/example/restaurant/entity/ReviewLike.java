@@ -1,32 +1,28 @@
 package com.example.restaurant.entity;
 
 import jakarta.persistence.*;
-import lombok.Getter;
-import lombok.Setter;
-
-import java.time.LocalDateTime;
+import lombok.*;
 
 @Entity
 @Getter
 @Setter
+@NoArgsConstructor
+@AllArgsConstructor
 public class ReviewLike {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id; // like_id
+    private Long id;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "review_id") // Review.id(FK)
-    private Review review;
-
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "user_id")   // User.id(FK) → 좋아요 누른 사람
     private User user;
 
-    private LocalDateTime createdAt;
+    @ManyToOne(fetch = FetchType.LAZY)
+    private Restaurant restaurant;
 
-    @PrePersist
-    public void created() {
-        this.createdAt = LocalDateTime.now();
-    }
+    private String reviewText; // 랜덤 리뷰 선택 시 저장 가능 (원하면 제거 가능)
+
+    private int likedIndex; // 0,1,2 중 어떤 리뷰를 좋아요 눌렀는지 저장 가능
+
+    private java.time.LocalDateTime createdAt = java.time.LocalDateTime.now();
 }

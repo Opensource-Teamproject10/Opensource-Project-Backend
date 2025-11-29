@@ -1,20 +1,25 @@
 package com.example.restaurant.entity;
 
 import jakarta.persistence.*;
-import lombok.Data;
+import lombok.*;
 
 @Entity
-@Data
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class UserRank {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;             // rank_id (PK)
+    private Long id;
 
-    private String rankName;     // Gold, Silver, Bronze
+    private String rankName;    // Bronze / Silver / Gold / Platinum
+    private String description; // 등급 설명
 
-    private int minPoint;        // 등급 최소 XP
-    private int maxPoint;        // 등급 최대 XP
+    private int minXp;          // 등급 최소 XP
+    private int maxXp;          // 등급 최대 XP
 
-    private String description;  // 등급 설명
+    private String iconUrl;     // 아이콘 URL 또는 이미지 이름 (선택)
 }
