@@ -35,6 +35,8 @@ services:
       - .env
     environment:
       SPRING_PROFILES_ACTIVE: docker
-      SPRING_DATASOURCE_URL: jdbc:mysql://restaurant-mysql:3306/restaurant_db?serverTimezone=UTC&characterEncoding=UTF-8
+      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/restaurant_db?serverTimezone=UTC&characterEncoding=UTF-8
       SPRING_DATASOURCE_USERNAME: ${MYSQL_USER}
       SPRING_DATASOURCE_PASSWORD: ${MYSQL_PASSWORD}
+      API_GOOGLE_KEY: ${API_GOOGLE_KEY}
+      API_GOOGLE_CX: ${API_GOOGLE_CX}

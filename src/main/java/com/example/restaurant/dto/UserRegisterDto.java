@@ -12,7 +12,8 @@ public class UserRegisterDto {
     private String email;
     private String password;
 
-    private String preferredArea;
-    private String selectedPriceRange;
-    private List<String> selectedCategories;
+    // 엔티티와 통일
+    private String preferredArea; // JSON key: preferredArea -> Entity field: region
+    private String selectedPriceRange; // JSON key: selectedPriceRange -> Entity field: pricePreference
+    private List<String> selectedCategories; // JSON key: selectedCategories -> Entity field: favoriteFoodCategories
 }

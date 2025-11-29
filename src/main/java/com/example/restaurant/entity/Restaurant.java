@@ -9,7 +9,6 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-
 public class Restaurant {
 
     @Id
@@ -23,9 +22,14 @@ public class Restaurant {
     private double x;           // 경도
     private double y;           // 위도
     private String region;      // 검색 지역명 (예: 홍대 맛집)
+
     @Column
     private String placeUrl;
+
     @Column(length = 1000)
     private String imageUrl;
 
+    // ⭐ 카카오 장소 고유 ID (카카오맵 상세 페이지용)
+    @Column(name = "kakao_id", length = 50)
+    private String kakaoId;
 }

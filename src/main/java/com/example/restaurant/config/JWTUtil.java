@@ -12,9 +12,11 @@ public class JWTUtil {
 
     // (이전 대화에서 사용한 유효한 테스트 키)
     // 이 키는 488비트입니다.
-    private static final String BASE64_SECRET = "VGhpcy1pcy1hLXN1cGVyLWxvbmctYW5kLXNlY3VyZS1zZWNyZXQtS2V5LWZvci1teS1KU1QtcHJvamVjdA=="; 
-    
-    private static final SecretKey SECRET_KEY = Keys.hmacShaKeyFor(Decoders.BASE64URL.decode(BASE64_SECRET));
+    private static final String BASE64_SECRET = "VGhpcy1pcy1hLXN1cGVyLWxvbmctYW5kLXNlY3VyZS1zZWNyZXQtS2V5LWZvci1teS1KU1QtcHJvamVjdA==";
+
+    private static final SecretKey SECRET_KEY = Keys.hmacShaKeyFor(
+            Decoders.BASE64URL.decode(BASE64_SECRET)
+    );
     
     private static final long EXPIRATION_MILLIS = 60 * 60 * 1000; // 1시간
 
@@ -57,13 +59,13 @@ public class JWTUtil {
         if (authHeader == null || !authHeader.startsWith("Bearer ")) {
             throw new IllegalArgumentException("Invalid or missing Authorization header");
         }
-        
+
         String token = authHeader.substring(7); // "Bearer " 부분 제거
 
         try {
             // SECRET_KEY를 사용하여 토큰 검증
             return Jwts.parser()
-                    .verifyWith(SECRET_KEY) 
+                    .verifyWith(SECRET_KEY)
                     .build()
                     .parseSignedClaims(token)
                     .getPayload();
@@ -78,13 +80,23 @@ public class JWTUtil {
      * Authorization 헤더에서 UserId (Long)를 추출합니다.
      */
     public static Long getUserIdFromToken(String authHeader) {
-        Claims claims = validateTokenAndGetClaims(authHeader);
-        
-        Number userIdNum = claims.get("userId", Number.class); 
+        String token = authHeader.startsWith("Bearer ")
+                ? authHeader.substring(7)
+                : authHeader;
 
-        if (userIdNum == null) {
-            throw new RuntimeException("Missing 'userId' claim in token");
+        try {
+            Claims claims = Jwts.parser()
+                    .verifyWith(SECRET_KEY)
+                    .build()
+                    .parseSignedClaims(token)
+                    .getPayload();
+
+            return claims.get("userId", Number.class).longValue();
+
+        } catch (Exception e) {
+            throw new RuntimeException("Invalid token", e);
         }
-        return userIdNum.longValue();
     }
+
+
 }

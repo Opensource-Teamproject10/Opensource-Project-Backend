@@ -9,5 +9,5 @@ import lombok.Data;
 public class FoodRecommendationDto {
     private String name;
     private String imageUrl;
-    private String FoodType;
+    private String foodType;
 }

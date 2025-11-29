@@ -34,9 +34,18 @@ public class TestDataLoader {
             user.setEmail("user" + i + "@example.com");
             user.setPassword("pass" + i);
 
-            user.setPreferredArea(REGIONS.get(random.nextInt(REGIONS.size())));
-            user.setPriceRange(PRICE_PREF.get(random.nextInt(PRICE_PREF.size())));
-            user.setFoodCategories(String.join(",", pickRandomSubset(FOOD_POOL, 3, random)));
+            // 이전 코드:
+// user.setPreferredArea(REGIONS.get(random.nextInt(REGIONS.size()))); ❌ setPreferredArea는 존재하지 않음
+// user.setPriceRange(PRICE_PREF.get(random.nextInt(PRICE_PREF.size()))); ❌ setPriceRange는 존재하지 않음
+// user.setFoodCategories(String.join(",", pickRandomSubset(FOOD_POOL, 3, random))); ❌ setFoodCategories는 존재하지 않음
+
+// 수정 후 코드:
+            user.setRegion(REGIONS.get(random.nextInt(REGIONS.size())));
+            user.setPricePreference(PRICE_PREF.get(random.nextInt(PRICE_PREF.size())));
+// setFavoriteFoodCategories는 List<String>을 받으므로, String.join 대신 List를 전달해야 함
+            user.setFavoriteFoodCategories(
+                    String.join(",", pickRandomSubset(FOOD_POOL, 3, random))
+            );
 
             users.add(user);
         }
