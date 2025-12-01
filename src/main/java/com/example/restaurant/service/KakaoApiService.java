@@ -24,6 +24,7 @@ import java.util.*;
 public class KakaoApiService {
 
     private final RestaurantRepository restaurantRepository;
+
     @Value("${api.kakao.key}")
     private String kakaoApiKey;
 
@@ -35,20 +36,32 @@ public class KakaoApiService {
 
     @Value("${api.google.key}")
     private String googleApiKey;
-    private static final String KAKAO_API_URL = "https://dapi.kakao.com/v2/local/search/keyword.json";
 
-    /** 지역 이름으로 음식점 수집 및 저장 */
+    private static final String KAKAO_API_URL =
+            "https://dapi.kakao.com/v2/local/search/keyword.json";
+
+    /** ⭐ 지역 기반 맛집 수집 (로딩 흐름 지원) */
     public void fetchAndSaveRestaurants(String keyword) {
+
+        System.out.println("⏳ [Kakao] '" + keyword + "' 수집 시작...");
+
         synchronized (this) {
             try {
 
                 HttpClient client = HttpClient.newHttpClient();
                 ObjectMapper mapper = new ObjectMapper();
 
+                // 🔥 Kakao API 호출
                 List<Restaurant> fetched = fetchFromKakao(keyword, client, mapper);
-                if (fetched.isEmpty()) return;
 
-                // 중복 제거 (name + address 기준)
+                System.out.println("📩 [Kakao] 응답 수: " + fetched.size());
+
+                if (fetched.isEmpty()) {
+                    System.out.println("⚠️ [" + keyword + "] Kakao 결과 없음");
+                    return;
+                }
+
+                // 🔥 중복 제거
                 Map<String, Restaurant> uniqueMap = new LinkedHashMap<>();
                 for (Restaurant r : fetched) {
                     uniqueMap.putIfAbsent(r.getName() + "_" + r.getAddress(), r);
@@ -56,41 +69,54 @@ public class KakaoApiService {
 
                 List<Restaurant> unique = new ArrayList<>(uniqueMap.values());
                 List<Restaurant> newOnes = unique.stream()
-                        .filter(r -> !restaurantRepository.existsByNameAndAddress(r.getName(), r.getAddress()))
+                        .filter(r -> !restaurantRepository.existsByNameAndAddress(
+                                r.getName(), r.getAddress()))
                         .toList();
 
                 if (!newOnes.isEmpty()) {
                     restaurantRepository.saveAll(newOnes);
-                    System.out.println("✅ [" + keyword + "] 새 데이터 " + newOnes.size() + "개 저장");
+                    System.out.println("🍽 [" + keyword + "] 새 데이터 " + newOnes.size() + "개 저장됨");
+                } else {
+                    System.out.println("ℹ️ [" + keyword + "] 저장할 신규 없음");
                 }
 
-            } catch (Exception ignored) {}
+            } catch (Exception e) {
+                System.out.println("❌ [Kakao] 수집 실패: " + e.getMessage());
+                throw new RuntimeException("Kakao API 오류", e);
+            } finally {
+                System.out.println("✅ [Kakao] '" + keyword + "' 수집 종료");
+            }
         }
     }
 
-    /** Kakao API 요청 */
+    /** ⭐ Kakao API 호출 */
     private List<Restaurant> fetchFromKakao(String query, HttpClient client, ObjectMapper mapper) {
+
+        System.out.println("➡️ [Kakao] 요청 시작: " + query);
+
         List<Restaurant> list = new ArrayList<>();
+
         try {
-            String url = KAKAO_API_URL + "?query=" + URLEncoder.encode(query, StandardCharsets.UTF_8);
-            System.out.println("📡 [Kakao API] 요청 URL = " + url);
-            System.out.println("📡 [Kakao API] Authorization = " + kakaoApiKey);
+            String url = KAKAO_API_URL + "?query=" +
+                    URLEncoder.encode(query, StandardCharsets.UTF_8);
+
             HttpRequest request = HttpRequest.newBuilder()
                     .uri(URI.create(url))
                     .header("Authorization", kakaoApiKey)
                     .build();
 
-            HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+            HttpResponse<String> response =
+                    client.send(request, HttpResponse.BodyHandlers.ofString());
 
-            System.out.println("📡 [Kakao API] 응답 코드 = " + response.statusCode());
-            System.out.println("📡 [Kakao API] 응답 바디 = " + response.body());
             JsonNode docs = mapper.readTree(response.body()).path("documents");
 
-            if (!docs.isArray()) return list;
+            if (!docs.isArray() || docs.size() == 0) return list;
 
             for (JsonNode node : docs) {
+
                 String name = node.path("place_name").asText();
                 String address = node.path("address_name").asText();
+
                 if (restaurantRepository.existsByNameAndAddress(name, address)) continue;
 
                 Restaurant r = Restaurant.builder()
@@ -108,8 +134,12 @@ public class KakaoApiService {
                 list.add(r);
             }
 
-        } catch (Exception ignored) {}
+        } catch (Exception e) {
+            System.out.println("❌ [Kakao] fetch 실패: " + e.getMessage());
+            throw new RuntimeException("Kakao fetch 실패", e);
+        }
 
+        System.out.println("⬅️ [Kakao] 응답 처리 완료");
         return list;
     }
 
