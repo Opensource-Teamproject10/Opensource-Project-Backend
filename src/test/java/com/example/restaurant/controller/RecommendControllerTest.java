@@ -8,7 +8,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
 import org.springframework.boot.test.mock.mockito.MockBean;
 import org.springframework.test.web.servlet.MockMvc;
-
+import org.springframework.security.test.context.support.WithMockUser;
 import java.util.Collections;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
@@ -28,11 +28,12 @@ public class RecommendControllerTest {
     @MockBean
     private AIRecommendService aiRecommendService;
 
+    @WithMockUser
     @Test
     void recommendFoods_success() throws Exception {
 
         Mockito.when(recommendService.recommendFoods(anyLong(), anyString(), anyString()))
-                .thenReturn(Collections.emptyList()); // 빈 리스트라도 리턴
+                .thenReturn(Collections.emptyList());
 
         mockMvc.perform(get("/api/recommend/foods")
                         .param("userId", "1")
