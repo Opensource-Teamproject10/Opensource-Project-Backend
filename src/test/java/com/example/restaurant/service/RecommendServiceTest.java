@@ -1,6 +1,7 @@
 package com.example.restaurant.service;
 
 import com.example.restaurant.dto.FoodRecommendationDto;
+import com.example.restaurant.entity.User;
 import com.example.restaurant.repository.UserFoodLogRepository;
 import com.example.restaurant.repository.UserRepository;
 import org.junit.jupiter.api.BeforeEach;
@@ -39,6 +40,19 @@ public class RecommendServiceTest {
     @Test
     void recommendFoods_returnsData() {
 
+        // 1) UserRepository mock
+        when(userRepository.findById(anyLong()))
+                .thenReturn(java.util.Optional.of(new User()));
+
+        // 2) count() mock → 반드시 1 이상이어야 기본 추천이 안 나온다
+        when(userFoodLogRepository.count())
+                .thenReturn(10L);
+
+        // 3) 최근 로그 mock
+        when(userFoodLogRepository.findByUserId(anyLong()))
+                .thenReturn(Collections.emptyList());
+
+        // 4) AI 추천 mock
         when(aiRecommendService.getAIRecommendations(anyLong(), anyString(), anyString()))
                 .thenReturn(List.of(
                         new FoodRecommendationDto("비빔밥", "한식")
@@ -50,4 +64,5 @@ public class RecommendServiceTest {
         assertThat(list).hasSize(1);
         assertThat(list.get(0).getName()).isEqualTo("비빔밥");
     }
+
 }
