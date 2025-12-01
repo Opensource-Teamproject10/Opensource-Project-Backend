@@ -76,7 +76,6 @@ public class AIRecommendService {
         for (String foodName : topFoods) {
             result.add(new FoodRecommendationDto(
                     foodName,
-                    kakaoApiService.fetchImageFromNaver(foodName),
                     foodType
             ));
         }
@@ -96,7 +95,6 @@ public class AIRecommendService {
                     String foodName = (String) r[0];
                     return new FoodRecommendationDto(
                             foodName,
-                            kakaoApiService.fetchImageFromNaver(foodName),
                             category
                     );
                 })

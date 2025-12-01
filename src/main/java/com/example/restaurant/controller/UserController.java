@@ -14,25 +14,34 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.web.bind.annotation.*;
 
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import java.util.Map;
 import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/user")
 @RequiredArgsConstructor
+@Tag(name = "유저 API", description = "회원가입, 로그인, 프로필 수정, 내 정보 조회 API")  // ⭐ 문서화 추가
 public class UserController {
 
     private final UserRepository userRepository;
     private final UserRankRepository userRankRepository;
     private final PasswordEncoder passwordEncoder;
 
-
     // =============================
     // 회원가입
     // =============================
+    @Operation(
+            summary = "회원가입",
+            description = "회원가입을 진행하고, 성공 시 JWT 토큰을 발급합니다."
+    )
     @PostMapping("/register")
-    public ResponseEntity<?> register(@RequestBody UserRegisterDto dto) {
-
+    public ResponseEntity<?> register(
+            @RequestBody UserRegisterDto dto
+    ) {
         if (userRepository.findByEmail(dto.getEmail()).isPresent()) {
             return ResponseEntity.badRequest().body("이미 가입된 이메일입니다.");
         }
@@ -64,12 +73,17 @@ public class UserController {
         ));
     }
 
-
     // =============================
     // 로그인
     // =============================
+    @Operation(
+            summary = "로그인",
+            description = "이메일과 비밀번호로 로그인하고 JWT 토큰을 발급받습니다."
+    )
     @PostMapping("/login")
-    public ResponseEntity<?> login(@RequestBody UserLoginDto dto) {
+    public ResponseEntity<?> login(
+            @RequestBody UserLoginDto dto
+    ) {
 
         Optional<User> optionalUser = userRepository.findByEmail(dto.getEmail());
         if (optionalUser.isEmpty()) {
@@ -90,13 +104,16 @@ public class UserController {
         ));
     }
 
-
     // =============================
     // 프로필 수정
     // =============================
+    @Operation(
+            summary = "프로필 수정",
+            description = "유저의 기분, 음식 타입, 지역 등을 수정합니다. JWT가 필요합니다."
+    )
     @PostMapping("/profile")
     public ResponseEntity<?> updateProfile(
-            @RequestHeader("Authorization") String authHeader,
+            @Parameter(description = "Bearer JWT 토큰") @RequestHeader("Authorization") String authHeader,
             @RequestBody UserProfileDto dto
     ) {
         Long userId = JWTUtil.getUserIdFromToken(authHeader.replace("Bearer ", ""));
@@ -106,7 +123,6 @@ public class UserController {
         user.setMood(dto.getMood());
         user.setFoodType(dto.getFoodType());
 
-        // ⭐ region 저장 추가
         if (dto.getRegion() != null && !dto.getRegion().isBlank()) {
             user.setRegion(dto.getRegion());
         }
@@ -115,14 +131,16 @@ public class UserController {
         return ResponseEntity.ok(toUserResponse(saved));
     }
 
-
-
-
     // =============================
     // 내 정보 조회
     // =============================
+    @Operation(
+            summary = "내 정보 조회",
+            description = "JWT 토큰 기반으로 현재 로그인한 사용자의 정보를 반환합니다."
+    )
     @GetMapping("/me")
     public ResponseEntity<UserResponseDto> getMyInfo(
+            @Parameter(description = "Bearer JWT 토큰")
             @RequestHeader("Authorization") String authHeader
     ) {
 
@@ -132,7 +150,6 @@ public class UserController {
                 .map(user -> ResponseEntity.ok(toUserResponse(user)))
                 .orElse(ResponseEntity.status(404).build());
     }
-
 
     // =============================
     // User → UserResponseDto 변환
@@ -148,7 +165,6 @@ public class UserController {
                 .mood(user.getMood())
                 .foodType(user.getFoodType())
                 .region(user.getRegion())
-
                 .rankName(rank != null ? rank.getRankName() : "Unranked")
                 .rankDescription(rank != null ? rank.getDescription() : "활동을 시작해보세요!")
                 .rankIcon(rank != null ? rank.getIconUrl() : null)

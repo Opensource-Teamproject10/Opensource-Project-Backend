@@ -1,5 +1,9 @@
 package com.example.restaurant.controller;
 
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.tags.Tag;
+
 import com.example.restaurant.dto.ReviewRequest;
 import com.example.restaurant.dto.ReviewResponse;
 import com.example.restaurant.entity.Review;
@@ -15,33 +19,38 @@ import java.util.stream.Collectors;
 @RestController
 @RequestMapping("/api/reviews")
 @RequiredArgsConstructor
+@Tag(name = "리뷰 API", description = "리뷰 작성 / 조회 API")   // ⭐ 문서화 추가
 public class ReviewController {
 
     private final ReviewService reviewService;
 
     // ⭐⭐ 리뷰 저장 (엔티티 대신 DTO 반환) ⭐⭐
+    @Operation(summary = "리뷰 작성", description = "ReviewRequest DTO를 받아 리뷰를 저장하고 ReviewResponse DTO로 반환합니다.")
     @PostMapping
-    public ResponseEntity<ReviewResponse> createReview(@RequestBody ReviewRequest request) {
-        // Service에서 Review 엔티티를 저장/업데이트
+    public ResponseEntity<ReviewResponse> createReview(
+            @Parameter(description = "리뷰 요청 DTO") @RequestBody ReviewRequest request
+    ) {
         Review review = reviewService.createReview(request);
-
-        // 엔티티를 DTO로 변환하여 반환 (직렬화 오류 방지)
         return ResponseEntity.ok(convertToResponseDto(review));
     }
 
     /** 리뷰 상세 조회 */
+    @Operation(summary = "리뷰 상세 조회", description = "특정 리뷰 ID로 리뷰를 조회합니다.")
     @GetMapping("/{reviewId}")
-    public ResponseEntity<ReviewResponse> getReview(@PathVariable Long reviewId) {
+    public ResponseEntity<ReviewResponse> getReview(
+            @Parameter(description = "리뷰 ID") @PathVariable Long reviewId
+    ) {
         Review review = reviewService.getReviewById(reviewId);
         return ResponseEntity.ok(convertToResponseDto(review));
     }
 
     // ⭐⭐ 유저의 전체 리뷰 조회 (List<DTO> 반환) ⭐⭐
+    @Operation(summary = "유저 리뷰 전체 조회", description = "특정 유저가 작성한 모든 리뷰를 반환합니다.")
     @GetMapping("/user/{userId}")
-    public ResponseEntity<List<ReviewResponse>> getUserReviews(@PathVariable Long userId) {
+    public ResponseEntity<List<ReviewResponse>> getUserReviews(
+            @Parameter(description = "유저 ID") @PathVariable Long userId
+    ) {
         List<Review> reviews = reviewService.getUserReviews(userId);
-
-        // List<Review>를 List<ReviewResponse>로 변환
         List<ReviewResponse> responses = reviews.stream()
                 .map(this::convertToResponseDto)
                 .collect(Collectors.toList());
@@ -50,14 +59,14 @@ public class ReviewController {
     }
 
     // ⭐⭐ 유저 + 레스토랑으로 리뷰 하나 찾기 (DTO 반환) ⭐⭐
+    @Operation(summary = "유저 + 식당 리뷰 조회", description = "특정 유저가 특정 식당에 작성한 리뷰를 조회합니다.")
     @GetMapping("/user/{userId}/restaurant/{restaurantId}")
     public ResponseEntity<ReviewResponse> getUserRestaurantReview(
-            @PathVariable Long userId,
-            @PathVariable Long restaurantId
+            @Parameter(description = "유저 ID") @PathVariable Long userId,
+            @Parameter(description = "식당 ID") @PathVariable Long restaurantId
     ) {
         Review review = reviewService.getReviewByUserAndRestaurant(userId, restaurantId);
 
-        // 리뷰가 없는 경우 404를 반환하거나 null 대신 빈 응답을 반환할 수 있도록 처리
         if (review == null) {
             return ResponseEntity.notFound().build();
         }
@@ -70,12 +79,10 @@ public class ReviewController {
         var user = review.getUser();
         var restaurant = review.getRestaurant();
 
-        // user, restaurant, rank가 null인지 확인 (Service에서 처리되어야 하지만 안전하게 재확인)
         if (user == null || restaurant == null) {
             throw new RuntimeException("Review entity has null User or Restaurant reference.");
         }
 
-        // 지연 로딩 문제 해결 및 안전한 널 체크 포함
         UserRank rank = user.getRank();
 
         return new ReviewResponse(
@@ -89,7 +96,6 @@ public class ReviewController {
                 review.getVisitedDate(),
                 review.getLikes(),
                 review.getCreatedAt(),
-                // 랭크 정보가 null일 경우 안전하게 기본값 사용
                 rank != null ? rank.getRankName() : "Unranked",
                 rank != null ? rank.getDescription() : "아직 등급이 없습니다.",
                 rank != null ? rank.getIconUrl() : null
